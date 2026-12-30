@@ -13,14 +13,14 @@ extension TailwindRule {
     private static let fractions = [2, 3, 4, 5, 6, 12].flatMap { bottom in (1..<bottom).map { fraction($0, bottom) } }
 
     /// Everything the list and the theme offer after the name.
-    func choices(theme: TailwindTheme) -> [Choice] {
+    func choices(from theme: inout ThemeChoices) -> [Choice] {
         guard !values.isEmpty else { return [Choice(name: "", css: "")] }
         return values.flatMap { value in
             switch value {
             case .word(let name, let css): [Choice(name: name, css: css)]
-            case .spacing: Self.spacings + Self.choices("spacing", in: theme)
+            case .spacing: Self.spacings + theme.choices(in: "spacing")
             case .fraction: Self.fractions
-            case .theme(let group): Self.choices(group, in: theme)
+            case .theme(let group): theme.choices(in: group)
             }
         }
     }
@@ -47,8 +47,19 @@ extension TailwindRule {
     private static func fraction(_ top: Int, _ bottom: Int) -> Choice {
         Choice(name: "\(top)/\(bottom)", css: "calc(\(top) / \(bottom) * 100%)")
     }
+}
 
-    private static func choices(_ group: String, in theme: TailwindTheme) -> [Choice] {
-        theme.keys(in: group).map { Choice(name: $0, css: "var(--\(group)-\($0))") }
+/// What the theme offers in each of its groups. Many rules share a group, such as the colors, so it looks only once.
+struct ThemeChoices {
+    private let theme: TailwindTheme
+    private var known: [String: [TailwindRule.Choice]] = [:]
+
+    init(_ theme: TailwindTheme) { self.theme = theme }
+
+    mutating func choices(in group: String) -> [TailwindRule.Choice] {
+        if let choices = known[group] { return choices }
+        let choices = theme.keys(in: group).map { TailwindRule.Choice(name: $0, css: "var(--\(group)-\($0))") }
+        known[group] = choices
+        return choices
     }
 }

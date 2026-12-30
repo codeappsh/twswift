@@ -29,31 +29,35 @@ public final class Tailwind: Sendable {
         rules = stylesheet.utilities + TailwindRule.all
         variants = TailwindVariant.all(theme: theme, custom: stylesheet.variants)
         prefix = stylesheet.prefix
-        classes = Self.classes(of: rules, theme: theme)
-        classIndex = Dictionary(uniqueKeysWithValues: classes.indices.map { [classes] in (classes[$0].name, $0) })
+        (classes, classIndex) = Self.classes(of: rules, theme: theme)
         ruleIndex = Dictionary(grouping: rules.indices.filter { [rules] in !rules[$0].values.isEmpty }) { [rules] in rules[$0].name }
         classNames = NameList(classes.map(\.name))
         variantNames = NameList(variants.map { $0.name + ":" })
     }
 
-    private static func classes(of rules: [TailwindRule], theme: TailwindTheme) -> [Class] {
-        var names: Set<String> = []
-        return rules.indices.flatMap { index in
-            rules[index].choices(theme: theme).compactMap { choice in
-                let name = rules[index].name + choice.name
-                return names.insert(name).inserted ? Class(name: name, rule: index, value: choice.css) : nil
+    /// Of two classes with the same name, the first one counts.
+    private static func classes(of rules: [TailwindRule], theme: TailwindTheme) -> (list: [Class], index: [String: Int]) {
+        var classes: [Class] = []
+        var index: [String: Int] = [:]
+        var themeChoices = ThemeChoices(theme)
+        for (rule, content) in rules.enumerated() {
+            for choice in content.choices(from: &themeChoices) {
+                let name = content.name + choice.name
+                guard index.updateValue(index[name] ?? classes.count, forKey: name) == nil else { continue }
+                classes.append(Class(name: name, rule: rule, value: choice.css))
             }
         }
+        return (classes, index)
     }
 
     // MARK: CSS
 
     /// What the class does, in short, such as `padding: 1rem (16px)`.
-    func css(of item: Class) -> String {
+    func css(of item: Class, color: CSSColor?) -> String {
         let rule = rules[item.rule]
-        let color = color(of: item)
-        let value = color?.text ?? theme.resolve(rule.isNegative ? "calc(\(item.value) * -1)" : item.value)
-        let css = rule.css.replacing("{}", with: value).replacing("{line-height}", with: lineHeight(of: item))
+        let value = color?.text ?? theme.resolve(rule.signed(item.value))
+        var css = rule.css.replacing("{}", with: value)
+        if rule.isFontSize { css = css.replacing("{line-height}", with: lineHeight(of: item)) }
         return theme.resolve(css) + pixels(of: value, in: rule)
     }
 

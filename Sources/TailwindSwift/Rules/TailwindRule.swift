@@ -11,12 +11,15 @@ struct TailwindRule {
     let isNegative: Bool
     /// The CSS for a value in brackets, which comes with a unit of its own.
     let writtenCSS: String
+    /// Font sizes come with a line height.
+    let isFontSize: Bool
 
     init(name: String, values: [Value], css: String, isNegative: Bool) {
         self.name = name
         self.values = values
         self.css = css
         self.isNegative = isNegative
+        isFontSize = css.contains("{line-height}")
         writtenCSS = values.isEmpty ? css : Self.withoutUnits(css)
     }
 

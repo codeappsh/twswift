@@ -59,7 +59,8 @@ struct CSSReader {
     private var isComment: Bool { position + 1 < bytes.count && bytes[position + 1] == UInt8(ascii: "*") }
 
     private mutating func skipComment() {
-        position += 2
+        // One after the start, so that `/*/` doesn't end where it begins.
+        position += 3
         while position < bytes.count, !(bytes[position] == UInt8(ascii: "/") && bytes[position - 1] == UInt8(ascii: "*")) { position += 1 }
         position += 1
     }

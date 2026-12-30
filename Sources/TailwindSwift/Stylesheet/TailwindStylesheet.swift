@@ -10,12 +10,22 @@ public struct TailwindStylesheet: Sendable {
     private(set) var prefix: String?
     /// Every file that was read, and when it was last changed.
     private(set) var files: [URL: Date] = [:]
+    /// Imports that weren't found, such as those of a package that isn't installed yet.
+    private var missing: [Import] = []
+
+    private struct Import {
+        let path: String
+        let file: URL
+        var target: URL? { StylesheetLocation.find(path, from: file) }
+    }
 
     /// Reads the file, which has `@import "tailwindcss"` in it. Packages are looked up in `node_modules`.
     public init(_ url: URL) { read(url) }
 
-    /// False when one of the files was changed since.
-    public var isCurrent: Bool { files.allSatisfy { Self.date(of: $0.key) == $0.value } }
+    /// False when one of the files was changed since, or when one that was missing can be there now.
+    public var isCurrent: Bool {
+        !files.isEmpty && files.allSatisfy { Self.date(of: $0.key) == $0.value } && !missing.contains { $0.target.flatMap(Self.date) != nil }
+    }
 
     private static func date(of url: URL) -> Date? {
         (try? FileManager.default.attributesOfItem(atPath: url.path))?[.modificationDate] as? Date
@@ -51,7 +61,9 @@ public struct TailwindStylesheet: Sendable {
         if let function = CSSFunction.first(["prefix"], in: text) { prefix = function.arguments[0] }
         let quoted = text.split(whereSeparator: { $0 == "\"" || $0 == "'" })
         let path = quoted.first { $0 != "url(" }.map(String.init)
-        if let path, let file = StylesheetLocation.find(path, from: url) { read(file) }
+        guard let path else { return }
+        let found = Import(path: path, file: url)
+        if let target = found.target, Self.date(of: target) != nil { read(target) } else { missing.append(found) }
     }
 
     private mutating func addUtility(_ name: String, _ body: [CSSStatement]) {

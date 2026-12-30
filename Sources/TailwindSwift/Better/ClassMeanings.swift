@@ -73,8 +73,6 @@ extension Tailwind {
 }
 
 extension TailwindRule {
-    var isFontSize: Bool { css.contains("{line-height}") }
-
     var isColor: Bool { values.contains { if case .theme("color") = $0 { true } else { false } } }
 
     var hasSpacing: Bool { values.contains { if case .spacing = $0 { true } else { false } } }

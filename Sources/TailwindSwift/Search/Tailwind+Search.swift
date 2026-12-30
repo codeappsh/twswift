@@ -37,7 +37,8 @@ extension Tailwind {
     }
 
     private func suggestion(_ item: Class, matched: [Int] = []) -> Suggestion {
-        Suggestion(name: item.name, css: css(of: item), color: color(of: item), matched: matched)
+        let color = color(of: item)
+        return Suggestion(name: item.name, css: css(of: item, color: color), color: color, matched: matched)
     }
 
     private func listedClass(_ index: Int, _ word: String) -> Suggestion {
@@ -53,7 +54,7 @@ extension Tailwind {
 
     /// `p-13` is a class too, but not one in the list.
     private func typedClass(_ word: String) -> [Suggestion]? {
-        guard word.last?.isNumber == true, !classes.contains(where: { $0.name == word }) else { return nil }
+        guard word.last?.isNumber == true, !isListed(word) else { return nil }
         let typed = rules.indices.compactMap { index -> Suggestion? in
             let rule = rules[index]
             guard !rule.values.isEmpty, word.hasPrefix(rule.name),
@@ -66,7 +67,8 @@ extension Tailwind {
     /// `bg-red-500/50`
     private func opacities(of word: String) -> [Suggestion]? {
         guard let slash = word.lastIndex(of: "/"),
-              let item = classes.first(where: { $0.name == word[..<slash] }), let color = color(of: item) else { return nil }
+              let index = classIndex[String(word[..<slash])], let color = color(of: classes[index]) else { return nil }
+        let item = classes[index]
         let typed = word[word.index(after: slash)...]
         let listed = TailwindRule.percentages.map(String.init).filter { $0.hasPrefix(typed) }
         let all = Int(typed).map { $0 <= 100 && !listed.contains(String(typed)) } == true ? [String(typed)] + listed : listed
