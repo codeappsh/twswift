@@ -56,10 +56,20 @@ struct BetterClass {
         // Shadows and masks mix their colors, and then a variable can do something else.
         let mixesColors = value.contains("var(") && (root.contains("shadow-") || root.hasPrefix("mask-"))
         guard let rule = tailwind.rule(root, for: value, type: type), !mixesColors else { return bracketed(root, value, type: type) }
-        if let short = shortName(rule, value) { return short }
+        if !isDifferent(rule, value), let short = shortName(rule, value) { return short }
         let needsType = tailwind.rule(root, for: value, type: nil)?.css != rule.css
         return bracketed(root, value, type: needsType ? type : nil)
     }
+
+    /// These put what is in brackets in their CSS as it is, while the class with that name also does something else.
+    private func isDifferent(_ rule: TailwindRule, _ value: String) -> Bool {
+        if rule.name == "scale-" { return true }
+        return ["none", "auto"].contains(value) && Self.wordsDiffer.contains(rule.name)
+    }
+
+    private static let wordsDiffer: Set = [
+        "col-span-", "row-span-", "line-clamp-", "shadow-", "inset-shadow-", "transition-", "translate-", "via-",
+    ]
 
     private func shortName(_ rule: TailwindRule, _ value: String) -> String? {
         listedClass(tailwind.meaning(of: rule, written: value), value) ?? spacing(rule, value) ?? number(rule, value) ?? signed(rule, value)
@@ -132,10 +142,10 @@ struct BetterClass {
     }
 
     private func name(property: String, value: String) -> String {
-        if let start = Self.writtenOnly[property] { return bracketed(start, value) }
+        let meaning = "\(property): " + CSSText.meaning(tailwind.theme.filled(value))
+        if let start = Self.writtenOnly[property] { return listedClass(meaning, value) ?? bracketed(start, value) }
         let written = "[\(property):\(CSSText.inBrackets(value))]"
         guard canStandAlone(property) else { return written }
-        let meaning = "\(property): " + CSSText.meaning(tailwind.theme.filled(value))
         guard meanings.classes(meaning).count < 2 else { return listedClass(meaning, value) ?? written }
         if let listed = listedClass(meaning, value) { return listed }
         guard let rule = rules[property], tailwind.rule(rule.name, for: value, type: nil)?.css == rule.css else { return written }
