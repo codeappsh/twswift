@@ -1,6 +1,6 @@
 # Notices
 
-The lists of classes and variants in `Sources/TailwindSwift/Rules`, and the files in `Tests/TailwindSwiftTests/Fixtures`, are made from [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss) 4.3.5. This package is not made or endorsed by Tailwind Labs.
+The lists of classes and variants in `Sources/TWSwift/Rules`, and the files in `Tests/TWSwiftTests/Fixtures`, are made from [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss) 4.3.5. This package is not made or endorsed by Tailwind Labs.
 
 ```
 MIT License

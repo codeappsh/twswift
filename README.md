@@ -1,4 +1,4 @@
-# tailwind-swift
+# twswift
 
 What an editor needs to know about [Tailwind CSS](https://tailwindcss.com) 4, in Swift. It runs without Node.
 
@@ -11,11 +11,11 @@ It doesn't generate stylesheets. [Code](https://github.com/codeappsh/code), a co
 ## Use
 
 ```swift
-.package(url: "https://github.com/codeappsh/tailwind-swift.git", exact: "0.1.0")
+.package(url: "https://github.com/codeappsh/twswift.git", exact: "0.1.0")
 ```
 
 ```swift
-import TailwindSwift
+import TWSwift
 
 // The CSS file with `@import "tailwindcss"` in it. The project's packages have to be installed.
 let stylesheet = TailwindStylesheet(URL(filePath: "/path/to/app.css"))

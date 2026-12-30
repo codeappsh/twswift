@@ -2,11 +2,11 @@
 import PackageDescription
 
 let package = Package(
-    name: "tailwind-swift",
+    name: "twswift",
     platforms: [.macOS(.v13), .iOS(.v16)],
-    products: [.library(name: "TailwindSwift", targets: ["TailwindSwift"])],
+    products: [.library(name: "TWSwift", targets: ["TWSwift"])],
     targets: [
-        .target(name: "TailwindSwift", resources: [.copy("Rules/TailwindClasses.txt"), .copy("Rules/TailwindVariants.txt")]),
-        .testTarget(name: "TailwindSwiftTests", dependencies: ["TailwindSwift"], resources: [.copy("Fixtures")]),
+        .target(name: "TWSwift", resources: [.copy("Rules/TailwindClasses.txt"), .copy("Rules/TailwindVariants.txt")]),
+        .testTarget(name: "TWSwiftTests", dependencies: ["TWSwift"], resources: [.copy("Fixtures")]),
     ]
 )

@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import TailwindSwift
+@testable import TWSwift
 
 struct StylesheetTests {
     /// A new folder with this stylesheet in it, which is removed at the end.

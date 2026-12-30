@@ -1,0 +1,860 @@
+-bg-conic-0 | --tw-gradient-position: from calc(0deg * -1) in oklab; background-image: conic-gradient(var(--tw-gradient-stops));
+-bg-linear-0 | --tw-gradient-position: calc(0deg * -1); @supports (background-image: linear-gradient(in lab, red, red)) { --tw-gradient-position: calc(0deg * -1) in oklab; } background-image: linear-gradient(var(--tw-gradient-stops));
+-mask-conic-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops, var(--tw-mask-conic-position))); --tw-mask-conic-position: 0deg;
+-mask-conic-2 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops, var(--tw-mask-conic-position))); --tw-mask-conic-position: calc(1deg * -2);
+-mask-linear-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops, var(--tw-mask-linear-position))); --tw-mask-linear-position: 0deg;
+-mask-linear-2 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops, var(--tw-mask-linear-position))); --tw-mask-linear-position: calc(1deg * -2);
+-rotate-x-0 | --tw-rotate-x: rotateX(calc(0deg * -1)); transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+-rotate-y-0 | --tw-rotate-y: rotateY(calc(0deg * -1)); transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+-rotate-z-0 | --tw-rotate-z: rotateZ(calc(0deg * -1)); transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+-scale-0 | --tw-scale-x: calc(0% * -1); --tw-scale-y: calc(0% * -1); --tw-scale-z: calc(0% * -1); scale: var(--tw-scale-x) var(--tw-scale-y);
+-scale-x-0 | --tw-scale-x: calc(0% * -1); scale: var(--tw-scale-x) var(--tw-scale-y);
+-scale-y-0 | --tw-scale-y: calc(0% * -1); scale: var(--tw-scale-x) var(--tw-scale-y);
+-scale-z-0 | --tw-scale-z: calc(0% * -1); scale: var(--tw-scale-x) var(--tw-scale-y) var(--tw-scale-z);
+-skew-0 | --tw-skew-x: skewX(calc(0deg * -1)); --tw-skew-y: skewY(calc(0deg * -1)); transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+-skew-x-0 | --tw-skew-x: skewX(calc(0deg * -1)); transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+-skew-y-0 | --tw-skew-y: skewY(calc(0deg * -1)); transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+-space-x-0 | --tw-space-x-reverse: 0; margin-inline-start: 0; margin-inline-end: 0;
+-space-x-0.5 | --tw-space-x-reverse: 0; margin-inline-start: calc(calc(var(--spacing) * -0.5) * var(--tw-space-x-reverse)); margin-inline-end: calc(calc(var(--spacing) * -0.5) * calc(1 - var(--tw-space-x-reverse)));
+-space-x-px | --tw-space-x-reverse: 0; margin-inline-start: calc(-1px * var(--tw-space-x-reverse)); margin-inline-end: calc(-1px * calc(1 - var(--tw-space-x-reverse)));
+-space-y-0 | --tw-space-y-reverse: 0; margin-block-start: 0; margin-block-end: 0;
+-space-y-0.5 | --tw-space-y-reverse: 0; margin-block-start: calc(calc(var(--spacing) * -0.5) * var(--tw-space-y-reverse)); margin-block-end: calc(calc(var(--spacing) * -0.5) * calc(1 - var(--tw-space-y-reverse)));
+-space-y-px | --tw-space-y-reverse: 0; margin-block-start: calc(-1px * var(--tw-space-y-reverse)); margin-block-end: calc(-1px * calc(1 - var(--tw-space-y-reverse)));
+-translate-0 | --tw-translate-x: 0px; --tw-translate-y: 0px; translate: var(--tw-translate-x) var(--tw-translate-y);
+-translate-0.5 | --tw-translate-x: calc(var(--spacing) * -0.5); --tw-translate-y: calc(var(--spacing) * -0.5); translate: var(--tw-translate-x) var(--tw-translate-y);
+-translate-1/2 | --tw-translate-x: calc(calc(1 / 2 * 100%) * -1); --tw-translate-y: calc(calc(1 / 2 * 100%) * -1); translate: var(--tw-translate-x) var(--tw-translate-y);
+-translate-full | --tw-translate-x: -100%; --tw-translate-y: -100%; translate: var(--tw-translate-x) var(--tw-translate-y);
+-translate-x-0 | --tw-translate-x: 0px; translate: var(--tw-translate-x) var(--tw-translate-y);
+-translate-x-0.5 | --tw-translate-x: calc(var(--spacing) * -0.5); translate: var(--tw-translate-x) var(--tw-translate-y);
+-translate-x-1/2 | --tw-translate-x: calc(calc(1 / 2 * 100%) * -1); translate: var(--tw-translate-x) var(--tw-translate-y);
+-translate-x-full | --tw-translate-x: -100%; translate: var(--tw-translate-x) var(--tw-translate-y);
+-translate-y-0 | --tw-translate-y: 0px; translate: var(--tw-translate-x) var(--tw-translate-y);
+-translate-y-0.5 | --tw-translate-y: calc(var(--spacing) * -0.5); translate: var(--tw-translate-x) var(--tw-translate-y);
+-translate-y-1/2 | --tw-translate-y: calc(calc(1 / 2 * 100%) * -1); translate: var(--tw-translate-x) var(--tw-translate-y);
+-translate-y-full | --tw-translate-y: -100%; translate: var(--tw-translate-x) var(--tw-translate-y);
+-translate-z-0 | --tw-translate-z: 0px; translate: var(--tw-translate-x) var(--tw-translate-y) var(--tw-translate-z);
+-translate-z-0.5 | --tw-translate-z: calc(var(--spacing) * -0.5); translate: var(--tw-translate-x) var(--tw-translate-y) var(--tw-translate-z);
+antialiased | -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+backdrop-blur-2xl | --tw-backdrop-blur: blur(var(--blur-2xl)); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-blur-lg | --tw-backdrop-blur: blur(var(--blur-lg)); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-blur-md | --tw-backdrop-blur: blur(var(--blur-md)); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-blur-none | --tw-backdrop-blur: ; -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-blur-sm | --tw-backdrop-blur: blur(var(--blur-sm)); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-blur-xl | --tw-backdrop-blur: blur(var(--blur-xl)); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-blur-xs | --tw-backdrop-blur: blur(var(--blur-xs)); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-brightness-0 | --tw-backdrop-brightness: brightness(0%); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-contrast-0 | --tw-backdrop-contrast: contrast(0%); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-grayscale | --tw-backdrop-grayscale: grayscale(100%); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-hue-rotate-0 | --tw-backdrop-hue-rotate: hue-rotate(0deg); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-invert | --tw-backdrop-invert: invert(100%); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-opacity-0 | --tw-backdrop-opacity: opacity(0%); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-saturate-0 | --tw-backdrop-saturate: saturate(0%); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+backdrop-sepia | --tw-backdrop-sepia: sepia(100%); -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, ); backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
+bg-conic | --tw-gradient-position: in oklab; background-image: conic-gradient(var(--tw-gradient-stops));
+bg-conic-0 | --tw-gradient-position: from 0deg in oklab; background-image: conic-gradient(var(--tw-gradient-stops));
+bg-linear-0 | --tw-gradient-position: 0deg; @supports (background-image: linear-gradient(in lab, red, red)) { --tw-gradient-position: 0deg in oklab; } background-image: linear-gradient(var(--tw-gradient-stops));
+bg-linear-to-b | --tw-gradient-position: to bottom; @supports (background-image: linear-gradient(in lab, red, red)) { --tw-gradient-position: to bottom in oklab; } background-image: linear-gradient(var(--tw-gradient-stops));
+bg-linear-to-bl | --tw-gradient-position: to bottom left; @supports (background-image: linear-gradient(in lab, red, red)) { --tw-gradient-position: to bottom left in oklab; } background-image: linear-gradient(var(--tw-gradient-stops));
+bg-linear-to-br | --tw-gradient-position: to bottom right; @supports (background-image: linear-gradient(in lab, red, red)) { --tw-gradient-position: to bottom right in oklab; } background-image: linear-gradient(var(--tw-gradient-stops));
+bg-linear-to-l | --tw-gradient-position: to left; @supports (background-image: linear-gradient(in lab, red, red)) { --tw-gradient-position: to left in oklab; } background-image: linear-gradient(var(--tw-gradient-stops));
+bg-linear-to-r | --tw-gradient-position: to right; @supports (background-image: linear-gradient(in lab, red, red)) { --tw-gradient-position: to right in oklab; } background-image: linear-gradient(var(--tw-gradient-stops));
+bg-linear-to-t | --tw-gradient-position: to top; @supports (background-image: linear-gradient(in lab, red, red)) { --tw-gradient-position: to top in oklab; } background-image: linear-gradient(var(--tw-gradient-stops));
+bg-linear-to-tl | --tw-gradient-position: to top left; @supports (background-image: linear-gradient(in lab, red, red)) { --tw-gradient-position: to top left in oklab; } background-image: linear-gradient(var(--tw-gradient-stops));
+bg-linear-to-tr | --tw-gradient-position: to top right; @supports (background-image: linear-gradient(in lab, red, red)) { --tw-gradient-position: to top right in oklab; } background-image: linear-gradient(var(--tw-gradient-stops));
+bg-radial | --tw-gradient-position: in oklab; background-image: radial-gradient(var(--tw-gradient-stops));
+blur-2xl | --tw-blur: blur(var(--blur-2xl)); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+blur-lg | --tw-blur: blur(var(--blur-lg)); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+blur-md | --tw-blur: blur(var(--blur-md)); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+blur-none | --tw-blur: ; filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+blur-sm | --tw-blur: blur(var(--blur-sm)); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+blur-xl | --tw-blur: blur(var(--blur-xl)); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+blur-xs | --tw-blur: blur(var(--blur-xs)); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+border | border-style: var(--tw-border-style); border-width: 1px;
+border-b | border-bottom-style: var(--tw-border-style); border-bottom-width: 1px;
+border-be | border-block-end-style: var(--tw-border-style); border-block-end-width: 1px;
+border-bs | border-block-start-style: var(--tw-border-style); border-block-start-width: 1px;
+border-e | border-inline-end-style: var(--tw-border-style); border-inline-end-width: 1px;
+border-l | border-left-style: var(--tw-border-style); border-left-width: 1px;
+border-r | border-right-style: var(--tw-border-style); border-right-width: 1px;
+border-s | border-inline-start-style: var(--tw-border-style); border-inline-start-width: 1px;
+border-spacing-0 | --tw-border-spacing-x: 0px; --tw-border-spacing-y: 0px; border-spacing: var(--tw-border-spacing-x) var(--tw-border-spacing-y);
+border-spacing-0.5 | --tw-border-spacing-x: calc(var(--spacing) * 0.5); --tw-border-spacing-y: calc(var(--spacing) * 0.5); border-spacing: var(--tw-border-spacing-x) var(--tw-border-spacing-y);
+border-spacing-1 | --tw-border-spacing-x: var(--spacing); --tw-border-spacing-y: var(--spacing); border-spacing: var(--tw-border-spacing-x) var(--tw-border-spacing-y);
+border-spacing-x-0 | --tw-border-spacing-x: 0px; border-spacing: var(--tw-border-spacing-x) var(--tw-border-spacing-y);
+border-spacing-x-0.5 | --tw-border-spacing-x: calc(var(--spacing) * 0.5); border-spacing: var(--tw-border-spacing-x) var(--tw-border-spacing-y);
+border-spacing-x-1 | --tw-border-spacing-x: var(--spacing); border-spacing: var(--tw-border-spacing-x) var(--tw-border-spacing-y);
+border-spacing-y-0 | --tw-border-spacing-y: 0px; border-spacing: var(--tw-border-spacing-x) var(--tw-border-spacing-y);
+border-spacing-y-0.5 | --tw-border-spacing-y: calc(var(--spacing) * 0.5); border-spacing: var(--tw-border-spacing-x) var(--tw-border-spacing-y);
+border-spacing-y-1 | --tw-border-spacing-y: var(--spacing); border-spacing: var(--tw-border-spacing-x) var(--tw-border-spacing-y);
+border-t | border-top-style: var(--tw-border-style); border-top-width: 1px;
+border-x | border-inline-style: var(--tw-border-style); border-inline-width: 1px;
+border-y | border-block-style: var(--tw-border-style); border-block-width: 1px;
+box-decoration-clone | -webkit-box-decoration-break: clone; box-decoration-break: clone;
+box-decoration-slice | -webkit-box-decoration-break: slice; box-decoration-break: slice;
+brightness-0 | --tw-brightness: brightness(0%); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+col-span-1 | grid-column: span 1 / span 1;
+contain-inline-size | --tw-contain-size: inline-size; contain: var(--tw-contain-size, ) var(--tw-contain-layout, ) var(--tw-contain-paint, ) var(--tw-contain-style, );
+contain-layout | --tw-contain-layout: layout; contain: var(--tw-contain-size, ) var(--tw-contain-layout, ) var(--tw-contain-paint, ) var(--tw-contain-style, );
+contain-paint | --tw-contain-paint: paint; contain: var(--tw-contain-size, ) var(--tw-contain-layout, ) var(--tw-contain-paint, ) var(--tw-contain-style, );
+contain-size | --tw-contain-size: size; contain: var(--tw-contain-size, ) var(--tw-contain-layout, ) var(--tw-contain-paint, ) var(--tw-contain-style, );
+contain-style | --tw-contain-style: style; contain: var(--tw-contain-size, ) var(--tw-contain-layout, ) var(--tw-contain-paint, ) var(--tw-contain-style, );
+container | width: 100%; @media (width >= 40rem) { max-width: 40rem; } @media (width >= 48rem) { max-width: 48rem; } @media (width >= 64rem) { max-width: 64rem; } @media (width >= 80rem) { max-width: 80rem; } @media (width >= 96rem) { max-width: 96rem; }
+contrast-0 | --tw-contrast: contrast(0%); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+diagonal-fractions | --tw-numeric-fraction: diagonal-fractions; font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+divide-x | --tw-divide-x-reverse: 0; border-inline-style: var(--tw-border-style); border-inline-start-width: calc(1px * var(--tw-divide-x-reverse)); border-inline-end-width: calc(1px * calc(1 - var(--tw-divide-x-reverse)));
+divide-x-reverse | --tw-divide-x-reverse: 1;
+divide-y | --tw-divide-y-reverse: 0; border-bottom-style: var(--tw-border-style); border-top-style: var(--tw-border-style); border-top-width: calc(1px * var(--tw-divide-y-reverse)); border-bottom-width: calc(1px * calc(1 - var(--tw-divide-y-reverse)));
+divide-y-reverse | --tw-divide-y-reverse: 1;
+drop-shadow-2xl | --tw-drop-shadow-size: drop-shadow(0 25px 25px var(--tw-drop-shadow-color, rgb(0 0 0 / 0.15))); --tw-drop-shadow: drop-shadow(var(--drop-shadow-2xl)); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+drop-shadow-amber-50 | --tw-drop-shadow-color: color-mix(in oklab, var(--color-amber-50) var(--tw-drop-shadow-alpha), transparent); --tw-drop-shadow: var(--tw-drop-shadow-size);
+drop-shadow-current | --tw-drop-shadow-color: color-mix(in oklab, currentcolor var(--tw-drop-shadow-alpha), transparent); --tw-drop-shadow: var(--tw-drop-shadow-size);
+drop-shadow-inherit | --tw-drop-shadow-color: inherit; --tw-drop-shadow: var(--tw-drop-shadow-size);
+drop-shadow-lg | --tw-drop-shadow-size: drop-shadow(0 4px 4px var(--tw-drop-shadow-color, rgb(0 0 0 / 0.15))); --tw-drop-shadow: drop-shadow(var(--drop-shadow-lg)); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+drop-shadow-md | --tw-drop-shadow-size: drop-shadow(0 3px 3px var(--tw-drop-shadow-color, rgb(0 0 0 / 0.12))); --tw-drop-shadow: drop-shadow(var(--drop-shadow-md)); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+drop-shadow-none | --tw-drop-shadow: ; filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+drop-shadow-sm | --tw-drop-shadow-size: drop-shadow(0 1px 2px var(--tw-drop-shadow-color, rgb(0 0 0 / 0.15))); --tw-drop-shadow: drop-shadow(var(--drop-shadow-sm)); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+drop-shadow-transparent | --tw-drop-shadow-color: color-mix(in oklab, transparent var(--tw-drop-shadow-alpha), transparent); --tw-drop-shadow: var(--tw-drop-shadow-size);
+drop-shadow-xl | --tw-drop-shadow-size: drop-shadow(0 9px 7px var(--tw-drop-shadow-color, rgb(0 0 0 / 0.1))); --tw-drop-shadow: drop-shadow(var(--drop-shadow-xl)); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+drop-shadow-xs | --tw-drop-shadow-size: drop-shadow(0 1px 1px var(--tw-drop-shadow-color, rgb(0 0 0 / 0.05))); --tw-drop-shadow: drop-shadow(var(--drop-shadow-xs)); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+duration-initial | --tw-duration: initial;
+ease-initial | --tw-ease: initial;
+flex-1/2 | flex: calc(1/2 * 100%);
+from-0% | --tw-gradient-from-position: 0%;
+from-amber-50 | --tw-gradient-from: var(--color-amber-50); --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+from-current | --tw-gradient-from: currentcolor; --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+from-inherit | --tw-gradient-from: inherit; --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+from-transparent | --tw-gradient-from: transparent; --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+grayscale | --tw-grayscale: grayscale(100%); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+hue-rotate-0 | --tw-hue-rotate: hue-rotate(0deg); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+hyphens-auto | -webkit-hyphens: auto; hyphens: auto;
+hyphens-manual | -webkit-hyphens: manual; hyphens: manual;
+hyphens-none | -webkit-hyphens: none; hyphens: none;
+inset-ring | --tw-inset-ring-shadow: inset 0 0 0 1px var(--tw-inset-ring-color, currentcolor); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+inset-ring-amber-50 | --tw-inset-ring-color: var(--color-amber-50);
+inset-ring-current | --tw-inset-ring-color: currentcolor;
+inset-ring-inherit | --tw-inset-ring-color: inherit;
+inset-ring-transparent | --tw-inset-ring-color: transparent;
+inset-shadow-2xs | --tw-inset-shadow: inset 0 1px var(--tw-inset-shadow-color, rgb(0 0 0 / 0.05)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+inset-shadow-amber-50 | --tw-inset-shadow-color: color-mix(in oklab, var(--color-amber-50) var(--tw-inset-shadow-alpha), transparent);
+inset-shadow-current | --tw-inset-shadow-color: color-mix(in oklab, currentcolor var(--tw-inset-shadow-alpha), transparent);
+inset-shadow-inherit | --tw-inset-shadow-color: inherit;
+inset-shadow-initial | --tw-inset-shadow-color: initial;
+inset-shadow-none | --tw-inset-shadow: inset 0 0 #0000; box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+inset-shadow-sm | --tw-inset-shadow: inset 0 2px 4px var(--tw-inset-shadow-color, rgb(0 0 0 / 0.05)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+inset-shadow-transparent | --tw-inset-shadow-color: color-mix(in oklab, transparent var(--tw-inset-shadow-alpha), transparent);
+invert | --tw-invert: invert(100%); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+line-clamp-1 | overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1;
+line-clamp-none | overflow: visible; display: block; -webkit-box-orient: horizontal; -webkit-line-clamp: unset;
+lining-nums | --tw-numeric-figure: lining-nums; font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+mask-b-from-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-position: 0px;
+mask-b-from-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-position: 0%;
+mask-b-from-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-position: calc(var(--spacing) * 0.5);
+mask-b-from-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-position: var(--spacing);
+mask-b-from-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-color: var(--color-amber-50);
+mask-b-from-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-color: currentcolor;
+mask-b-from-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-color: inherit;
+mask-b-from-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-color: transparent;
+mask-b-to-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-position: 0px;
+mask-b-to-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-position: 0%;
+mask-b-to-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-position: calc(var(--spacing) * 0.5);
+mask-b-to-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-position: var(--spacing);
+mask-b-to-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-color: var(--color-amber-50);
+mask-b-to-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-color: currentcolor;
+mask-b-to-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-color: inherit;
+mask-b-to-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-color: transparent;
+mask-circle | --tw-mask-radial-shape: circle;
+mask-conic-from-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-from-position: 0px;
+mask-conic-from-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-from-position: 0%;
+mask-conic-from-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-from-position: calc(var(--spacing) * 0.5);
+mask-conic-from-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-from-position: var(--spacing);
+mask-conic-from-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-from-color: var(--color-amber-50);
+mask-conic-from-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-from-color: currentcolor;
+mask-conic-from-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-from-color: inherit;
+mask-conic-from-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-from-color: transparent;
+mask-conic-to-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-to-position: 0px;
+mask-conic-to-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-to-position: 0%;
+mask-conic-to-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-to-position: calc(var(--spacing) * 0.5);
+mask-conic-to-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-to-position: var(--spacing);
+mask-conic-to-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-to-color: var(--color-amber-50);
+mask-conic-to-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-to-color: currentcolor;
+mask-conic-to-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-to-color: inherit;
+mask-conic-to-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-conic-stops: from var(--tw-mask-conic-position), var(--tw-mask-conic-from-color) var(--tw-mask-conic-from-position), var(--tw-mask-conic-to-color) var(--tw-mask-conic-to-position); --tw-mask-conic: conic-gradient(var(--tw-mask-conic-stops)); --tw-mask-conic-to-color: transparent;
+mask-ellipse | --tw-mask-radial-shape: ellipse;
+mask-l-from-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-position: 0px;
+mask-l-from-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-position: 0%;
+mask-l-from-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-position: calc(var(--spacing) * 0.5);
+mask-l-from-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-position: var(--spacing);
+mask-l-from-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-color: var(--color-amber-50);
+mask-l-from-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-color: currentcolor;
+mask-l-from-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-color: inherit;
+mask-l-from-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-color: transparent;
+mask-l-to-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-position: 0px;
+mask-l-to-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-position: 0%;
+mask-l-to-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-position: calc(var(--spacing) * 0.5);
+mask-l-to-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-position: var(--spacing);
+mask-l-to-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-color: var(--color-amber-50);
+mask-l-to-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-color: currentcolor;
+mask-l-to-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-color: inherit;
+mask-l-to-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-color: transparent;
+mask-linear-from-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-from-position: 0px;
+mask-linear-from-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-from-position: 0%;
+mask-linear-from-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-from-position: calc(var(--spacing) * 0.5);
+mask-linear-from-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-from-position: var(--spacing);
+mask-linear-from-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-from-color: var(--color-amber-50);
+mask-linear-from-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-from-color: currentcolor;
+mask-linear-from-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-from-color: inherit;
+mask-linear-from-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-from-color: transparent;
+mask-linear-to-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-to-position: 0px;
+mask-linear-to-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-to-position: 0%;
+mask-linear-to-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-to-position: calc(var(--spacing) * 0.5);
+mask-linear-to-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-to-position: var(--spacing);
+mask-linear-to-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-to-color: var(--color-amber-50);
+mask-linear-to-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-to-color: currentcolor;
+mask-linear-to-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-to-color: inherit;
+mask-linear-to-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear-stops: var(--tw-mask-linear-position), var(--tw-mask-linear-from-color) var(--tw-mask-linear-from-position), var(--tw-mask-linear-to-color) var(--tw-mask-linear-to-position); --tw-mask-linear: linear-gradient(var(--tw-mask-linear-stops)); --tw-mask-linear-to-color: transparent;
+mask-r-from-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-position: 0px;
+mask-r-from-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-position: 0%;
+mask-r-from-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-position: calc(var(--spacing) * 0.5);
+mask-r-from-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-position: var(--spacing);
+mask-r-from-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-color: var(--color-amber-50);
+mask-r-from-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-color: currentcolor;
+mask-r-from-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-color: inherit;
+mask-r-from-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-color: transparent;
+mask-r-to-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-position: 0px;
+mask-r-to-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-position: 0%;
+mask-r-to-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-position: calc(var(--spacing) * 0.5);
+mask-r-to-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-position: var(--spacing);
+mask-r-to-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-color: var(--color-amber-50);
+mask-r-to-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-color: currentcolor;
+mask-r-to-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-color: inherit;
+mask-r-to-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-color: transparent;
+mask-radial-at-bottom | --tw-mask-radial-position: bottom;
+mask-radial-at-bottom-left | --tw-mask-radial-position: bottom left;
+mask-radial-at-bottom-right | --tw-mask-radial-position: bottom right;
+mask-radial-at-center | --tw-mask-radial-position: center;
+mask-radial-at-left | --tw-mask-radial-position: left;
+mask-radial-at-right | --tw-mask-radial-position: right;
+mask-radial-at-top | --tw-mask-radial-position: top;
+mask-radial-at-top-left | --tw-mask-radial-position: top left;
+mask-radial-at-top-right | --tw-mask-radial-position: top right;
+mask-radial-closest-corner | --tw-mask-radial-size: closest-corner;
+mask-radial-closest-side | --tw-mask-radial-size: closest-side;
+mask-radial-farthest-corner | --tw-mask-radial-size: farthest-corner;
+mask-radial-farthest-side | --tw-mask-radial-size: farthest-side;
+mask-radial-from-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-from-position: 0px;
+mask-radial-from-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-from-position: 0%;
+mask-radial-from-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-from-position: calc(var(--spacing) * 0.5);
+mask-radial-from-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-from-position: var(--spacing);
+mask-radial-from-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-from-color: var(--color-amber-50);
+mask-radial-from-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-from-color: currentcolor;
+mask-radial-from-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-from-color: inherit;
+mask-radial-from-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-from-color: transparent;
+mask-radial-to-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-to-position: 0px;
+mask-radial-to-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-to-position: 0%;
+mask-radial-to-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-to-position: calc(var(--spacing) * 0.5);
+mask-radial-to-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-to-position: var(--spacing);
+mask-radial-to-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-to-color: var(--color-amber-50);
+mask-radial-to-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-to-color: currentcolor;
+mask-radial-to-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-to-color: inherit;
+mask-radial-to-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-radial-stops: var(--tw-mask-radial-shape) var(--tw-mask-radial-size) at var(--tw-mask-radial-position), var(--tw-mask-radial-from-color) var(--tw-mask-radial-from-position), var(--tw-mask-radial-to-color) var(--tw-mask-radial-to-position); --tw-mask-radial: radial-gradient(var(--tw-mask-radial-stops)); --tw-mask-radial-to-color: transparent;
+mask-t-from-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-position: 0px;
+mask-t-from-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-position: 0%;
+mask-t-from-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-position: calc(var(--spacing) * 0.5);
+mask-t-from-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-position: var(--spacing);
+mask-t-from-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-color: var(--color-amber-50);
+mask-t-from-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-color: currentcolor;
+mask-t-from-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-color: inherit;
+mask-t-from-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-color: transparent;
+mask-t-to-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-position: 0px;
+mask-t-to-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-position: 0%;
+mask-t-to-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-position: calc(var(--spacing) * 0.5);
+mask-t-to-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-position: var(--spacing);
+mask-t-to-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-color: var(--color-amber-50);
+mask-t-to-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-color: currentcolor;
+mask-t-to-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-color: inherit;
+mask-t-to-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-color: transparent;
+mask-x-from-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-position: 0px; --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-position: 0px;
+mask-x-from-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-position: 0%; --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-position: 0%;
+mask-x-from-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-position: calc(var(--spacing) * 0.5); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-position: calc(var(--spacing) * 0.5);
+mask-x-from-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-position: var(--spacing); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-position: var(--spacing);
+mask-x-from-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-color: var(--color-amber-50); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-color: var(--color-amber-50);
+mask-x-from-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-color: currentcolor; --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-color: currentcolor;
+mask-x-from-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-color: inherit; --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-color: inherit;
+mask-x-from-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-from-color: transparent; --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-from-color: transparent;
+mask-x-to-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-position: 0px; --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-position: 0px;
+mask-x-to-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-position: 0%; --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-position: 0%;
+mask-x-to-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-position: calc(var(--spacing) * 0.5); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-position: calc(var(--spacing) * 0.5);
+mask-x-to-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-position: var(--spacing); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-position: var(--spacing);
+mask-x-to-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-color: var(--color-amber-50); --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-color: var(--color-amber-50);
+mask-x-to-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-color: currentcolor; --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-color: currentcolor;
+mask-x-to-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-color: inherit; --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-color: inherit;
+mask-x-to-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-right: linear-gradient(to right, var(--tw-mask-right-from-color) var(--tw-mask-right-from-position), var(--tw-mask-right-to-color) var(--tw-mask-right-to-position)); --tw-mask-right-to-color: transparent; --tw-mask-left: linear-gradient(to left, var(--tw-mask-left-from-color) var(--tw-mask-left-from-position), var(--tw-mask-left-to-color) var(--tw-mask-left-to-position)); --tw-mask-left-to-color: transparent;
+mask-y-from-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-position: 0px; --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-position: 0px;
+mask-y-from-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-position: 0%; --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-position: 0%;
+mask-y-from-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-position: calc(var(--spacing) * 0.5); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-position: calc(var(--spacing) * 0.5);
+mask-y-from-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-position: var(--spacing); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-position: var(--spacing);
+mask-y-from-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-color: var(--color-amber-50); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-color: var(--color-amber-50);
+mask-y-from-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-color: currentcolor; --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-color: currentcolor;
+mask-y-from-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-color: inherit; --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-color: inherit;
+mask-y-from-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-from-color: transparent; --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-from-color: transparent;
+mask-y-to-0 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-position: 0px; --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-position: 0px;
+mask-y-to-0% | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-position: 0%; --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-position: 0%;
+mask-y-to-0.5 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-position: calc(var(--spacing) * 0.5); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-position: calc(var(--spacing) * 0.5);
+mask-y-to-1 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-position: var(--spacing); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-position: var(--spacing);
+mask-y-to-amber-50 | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-color: var(--color-amber-50); --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-color: var(--color-amber-50);
+mask-y-to-current | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-color: currentcolor; --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-color: currentcolor;
+mask-y-to-inherit | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-color: inherit; --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-color: inherit;
+mask-y-to-transparent | mask-image: var(--tw-mask-linear), var(--tw-mask-radial), var(--tw-mask-conic); mask-composite: intersect; --tw-mask-linear: var(--tw-mask-left), var(--tw-mask-right), var(--tw-mask-bottom), var(--tw-mask-top); --tw-mask-top: linear-gradient(to top, var(--tw-mask-top-from-color) var(--tw-mask-top-from-position), var(--tw-mask-top-to-color) var(--tw-mask-top-to-position)); --tw-mask-top-to-color: transparent; --tw-mask-bottom: linear-gradient(to bottom, var(--tw-mask-bottom-from-color) var(--tw-mask-bottom-from-position), var(--tw-mask-bottom-to-color) var(--tw-mask-bottom-to-position)); --tw-mask-bottom-to-color: transparent;
+not-sr-only | position: static; width: auto; height: auto; padding: 0; margin: 0; overflow: visible; clip-path: none; white-space: normal;
+oldstyle-nums | --tw-numeric-figure: oldstyle-nums; font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+ordinal | --tw-ordinal: ordinal; font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+outline | outline-style: var(--tw-outline-style); outline-width: 1px;
+outline-hidden | --tw-outline-style: none; outline-style: none; @media (forced-colors: active) { outline: 2px solid transparent; outline-offset: 2px; }
+placeholder-amber-50 | color: var(--color-amber-50);
+placeholder-current | color: currentcolor;
+placeholder-inherit | color: inherit;
+placeholder-transparent | color: transparent;
+proportional-nums | --tw-numeric-spacing: proportional-nums; font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+ring | --tw-ring-shadow: var(--tw-ring-inset, ) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+ring-amber-50 | --tw-ring-color: var(--color-amber-50);
+ring-current | --tw-ring-color: currentcolor;
+ring-inherit | --tw-ring-color: inherit;
+ring-inset | --tw-ring-inset: inset;
+ring-offset-0 | --tw-ring-offset-width: 0px; --tw-ring-offset-shadow: var(--tw-ring-inset, ) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+ring-offset-amber-50 | --tw-ring-offset-color: var(--color-amber-50);
+ring-offset-current | --tw-ring-offset-color: currentcolor;
+ring-offset-inherit | --tw-ring-offset-color: inherit;
+ring-offset-transparent | --tw-ring-offset-color: transparent;
+ring-transparent | --tw-ring-color: transparent;
+rotate-x-0 | --tw-rotate-x: rotateX(0deg); transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+rotate-y-0 | --tw-rotate-y: rotateY(0deg); transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+rotate-z-0 | --tw-rotate-z: rotateZ(0deg); transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+row-span-1 | grid-row: span 1 / span 1;
+saturate-0 | --tw-saturate: saturate(0%); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+scale-0 | --tw-scale-x: 0%; --tw-scale-y: 0%; --tw-scale-z: 0%; scale: var(--tw-scale-x) var(--tw-scale-y);
+scale-3d | scale: var(--tw-scale-x) var(--tw-scale-y) var(--tw-scale-z);
+scale-x-0 | --tw-scale-x: 0%; scale: var(--tw-scale-x) var(--tw-scale-y);
+scale-y-0 | --tw-scale-y: 0%; scale: var(--tw-scale-x) var(--tw-scale-y);
+scale-z-0 | --tw-scale-z: 0%; scale: var(--tw-scale-x) var(--tw-scale-y) var(--tw-scale-z);
+scrollbar-thumb-amber-50 | --tw-scrollbar-thumb: var(--color-amber-50); scrollbar-color: var(--tw-scrollbar-thumb) var(--tw-scrollbar-track);
+scrollbar-thumb-current | --tw-scrollbar-thumb: currentcolor; scrollbar-color: var(--tw-scrollbar-thumb) var(--tw-scrollbar-track);
+scrollbar-thumb-inherit | --tw-scrollbar-thumb: inherit; scrollbar-color: var(--tw-scrollbar-thumb) var(--tw-scrollbar-track);
+scrollbar-thumb-transparent | --tw-scrollbar-thumb: transparent; scrollbar-color: var(--tw-scrollbar-thumb) var(--tw-scrollbar-track);
+scrollbar-track-amber-50 | --tw-scrollbar-track: var(--color-amber-50); scrollbar-color: var(--tw-scrollbar-thumb) var(--tw-scrollbar-track);
+scrollbar-track-current | --tw-scrollbar-track: currentcolor; scrollbar-color: var(--tw-scrollbar-thumb) var(--tw-scrollbar-track);
+scrollbar-track-inherit | --tw-scrollbar-track: inherit; scrollbar-color: var(--tw-scrollbar-thumb) var(--tw-scrollbar-track);
+scrollbar-track-transparent | --tw-scrollbar-track: transparent; scrollbar-color: var(--tw-scrollbar-thumb) var(--tw-scrollbar-track);
+select-all | -webkit-user-select: all; user-select: all;
+select-auto | -webkit-user-select: auto; user-select: auto;
+select-none | -webkit-user-select: none; user-select: none;
+select-text | -webkit-user-select: text; user-select: text;
+sepia | --tw-sepia: sepia(100%); filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
+shadow | --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+shadow-2xl | --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+shadow-2xs | --tw-shadow: 0 1px var(--tw-shadow-color, rgb(0 0 0 / 0.05)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+shadow-amber-50 | --tw-shadow-color: color-mix(in oklab, var(--color-amber-50) var(--tw-shadow-alpha), transparent);
+shadow-current | --tw-shadow-color: color-mix(in oklab, currentcolor var(--tw-shadow-alpha), transparent);
+shadow-inherit | --tw-shadow-color: inherit;
+shadow-initial | --tw-shadow-color: initial;
+shadow-inner | --tw-shadow: inset 0 2px 4px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.05)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+shadow-lg | --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+shadow-none | --tw-shadow: 0 0 #0000; box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+shadow-transparent | --tw-shadow-color: color-mix(in oklab, transparent var(--tw-shadow-alpha), transparent);
+shadow-xs | --tw-shadow: 0 1px 2px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.05)); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+skew-0 | --tw-skew-x: skewX(0deg); --tw-skew-y: skewY(0deg); transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+skew-x-0 | --tw-skew-x: skewX(0deg); transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+skew-y-0 | --tw-skew-y: skewY(0deg); transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+slashed-zero | --tw-slashed-zero: slashed-zero; font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+snap-both | scroll-snap-type: both var(--tw-scroll-snap-strictness);
+snap-mandatory | --tw-scroll-snap-strictness: mandatory;
+snap-proximity | --tw-scroll-snap-strictness: proximity;
+snap-x | scroll-snap-type: x var(--tw-scroll-snap-strictness);
+snap-y | scroll-snap-type: y var(--tw-scroll-snap-strictness);
+space-x-1 | --tw-space-x-reverse: 0; margin-inline-start: calc(var(--spacing) * var(--tw-space-x-reverse)); margin-inline-end: calc(var(--spacing) * calc(1 - var(--tw-space-x-reverse)));
+space-x-reverse | --tw-space-x-reverse: 1;
+space-y-1 | --tw-space-y-reverse: 0; margin-block-start: calc(var(--spacing) * var(--tw-space-y-reverse)); margin-block-end: calc(var(--spacing) * calc(1 - var(--tw-space-y-reverse)));
+space-y-reverse | --tw-space-y-reverse: 1;
+sr-only | position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border-width: 0;
+stacked-fractions | --tw-numeric-fraction: stacked-fractions; font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+subpixel-antialiased | -webkit-font-smoothing: auto; -moz-osx-font-smoothing: auto;
+tabular-nums | --tw-numeric-spacing: tabular-nums; font-variant-numeric: var(--tw-ordinal, ) var(--tw-slashed-zero, ) var(--tw-numeric-figure, ) var(--tw-numeric-spacing, ) var(--tw-numeric-fraction, );
+text-shadow-amber-50 | --tw-text-shadow-color: color-mix(in oklab, var(--color-amber-50) var(--tw-text-shadow-alpha), transparent);
+text-shadow-current | --tw-text-shadow-color: color-mix(in oklab, currentcolor var(--tw-text-shadow-alpha), transparent);
+text-shadow-inherit | --tw-text-shadow-color: inherit;
+text-shadow-initial | --tw-text-shadow-color: initial;
+text-shadow-transparent | --tw-text-shadow-color: color-mix(in oklab, transparent var(--tw-text-shadow-alpha), transparent);
+to-0% | --tw-gradient-to-position: 0%;
+to-amber-50 | --tw-gradient-to: var(--color-amber-50); --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+to-current | --tw-gradient-to: currentcolor; --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+to-inherit | --tw-gradient-to: inherit; --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+to-transparent | --tw-gradient-to: transparent; --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+touch-pan-down | --tw-pan-y: pan-down; touch-action: var(--tw-pan-x, ) var(--tw-pan-y, ) var(--tw-pinch-zoom, );
+touch-pan-left | --tw-pan-x: pan-left; touch-action: var(--tw-pan-x, ) var(--tw-pan-y, ) var(--tw-pinch-zoom, );
+touch-pan-right | --tw-pan-x: pan-right; touch-action: var(--tw-pan-x, ) var(--tw-pan-y, ) var(--tw-pinch-zoom, );
+touch-pan-up | --tw-pan-y: pan-up; touch-action: var(--tw-pan-x, ) var(--tw-pan-y, ) var(--tw-pinch-zoom, );
+touch-pan-x | --tw-pan-x: pan-x; touch-action: var(--tw-pan-x, ) var(--tw-pan-y, ) var(--tw-pinch-zoom, );
+touch-pan-y | --tw-pan-y: pan-y; touch-action: var(--tw-pan-x, ) var(--tw-pan-y, ) var(--tw-pinch-zoom, );
+touch-pinch-zoom | --tw-pinch-zoom: pinch-zoom; touch-action: var(--tw-pan-x, ) var(--tw-pan-y, ) var(--tw-pinch-zoom, );
+transform | transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+transform-gpu | transform: translateZ(0) var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+transition | transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration));
+transition-all | transition-property: all; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration));
+transition-colors | transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration));
+transition-opacity | transition-property: opacity; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration));
+transition-shadow | transition-property: box-shadow; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration));
+transition-transform | transition-property: transform, translate, scale, rotate; transition-timing-function: var(--tw-ease, var(--default-transition-timing-function)); transition-duration: var(--tw-duration, var(--default-transition-duration));
+translate-1 | --tw-translate-x: var(--spacing); --tw-translate-y: var(--spacing); translate: var(--tw-translate-x) var(--tw-translate-y);
+translate-3d | translate: var(--tw-translate-x) var(--tw-translate-y) var(--tw-translate-z);
+translate-1/2 | --tw-translate-x: calc(1 / 2 * 100%); --tw-translate-y: calc(1 / 2 * 100%); translate: var(--tw-translate-x) var(--tw-translate-y);
+translate-x-1 | --tw-translate-x: var(--spacing); translate: var(--tw-translate-x) var(--tw-translate-y);
+translate-x-1/2 | --tw-translate-x: calc(1 / 2 * 100%); translate: var(--tw-translate-x) var(--tw-translate-y);
+translate-y-1 | --tw-translate-y: var(--spacing); translate: var(--tw-translate-x) var(--tw-translate-y);
+translate-y-1/2 | --tw-translate-y: calc(1 / 2 * 100%); translate: var(--tw-translate-x) var(--tw-translate-y);
+translate-z-1 | --tw-translate-z: var(--spacing); translate: var(--tw-translate-x) var(--tw-translate-y) var(--tw-translate-z);
+via-0% | --tw-gradient-via-position: 0%;
+via-amber-50 | --tw-gradient-via: var(--color-amber-50); --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position); --tw-gradient-stops: var(--tw-gradient-via-stops);
+via-current | --tw-gradient-via: currentcolor; --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position); --tw-gradient-stops: var(--tw-gradient-via-stops);
+via-inherit | --tw-gradient-via: inherit; --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position); --tw-gradient-stops: var(--tw-gradient-via-stops);
+via-none | --tw-gradient-via-stops: initial;
+via-transparent | --tw-gradient-via: transparent; --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position); --tw-gradient-stops: var(--tw-gradient-via-stops);
+* | :is(& > *)
+** | :is(& *)
+not-hover | &:not(*:hover) @media not (hover: hover)
+not-motion-safe | @media not (prefers-reduced-motion: no-preference)
+not-motion-reduce | @media not (prefers-reduced-motion: reduce)
+not-contrast-more | @media not (prefers-contrast: more)
+not-contrast-less | @media not (prefers-contrast: less)
+not-sm | @media not (width >= 40rem)
+not-md | @media not (width >= 48rem)
+not-lg | @media not (width >= 64rem)
+not-xl | @media not (width >= 80rem)
+not-2xl | @media not (width >= 96rem)
+not-portrait | @media not (orientation: portrait)
+not-landscape | @media not (orientation: landscape)
+not-ltr | &:not(*:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *))
+not-rtl | &:not(*:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *))
+not-print | @media not print
+not-forced-colors | @media not (forced-colors: active)
+not-inverted-colors | @media not (inverted-colors: inverted)
+not-pointer-none | @media not (pointer: none)
+not-pointer-coarse | @media not (pointer: coarse)
+not-pointer-fine | @media not (pointer: fine)
+not-any-pointer-none | @media not (any-pointer: none)
+not-any-pointer-coarse | @media not (any-pointer: coarse)
+not-any-pointer-fine | @media not (any-pointer: fine)
+not-noscript | @media not (scripting: none)
+group-first | :is(:where(.group):first-child &)
+group-last | :is(:where(.group):last-child &)
+group-only | :is(:where(.group):only-child &)
+group-odd | :is(:where(.group):nth-child(odd) &)
+group-even | :is(:where(.group):nth-child(even) &)
+group-first-of-type | :is(:where(.group):first-of-type &)
+group-last-of-type | :is(:where(.group):last-of-type &)
+group-only-of-type | :is(:where(.group):only-of-type &)
+group-visited | :is(:where(.group):visited &)
+group-target | :is(:where(.group):target &)
+group-open | :is(:where(.group):is([open], :popover-open, :open) &)
+group-default | :is(:where(.group):default &)
+group-checked | :is(:where(.group):checked &)
+group-indeterminate | :is(:where(.group):indeterminate &)
+group-placeholder-shown | :is(:where(.group):placeholder-shown &)
+group-autofill | :is(:where(.group):autofill &)
+group-optional | :is(:where(.group):optional &)
+group-required | :is(:where(.group):required &)
+group-valid | :is(:where(.group):valid &)
+group-invalid | :is(:where(.group):invalid &)
+group-user-valid | :is(:where(.group):user-valid &)
+group-user-invalid | :is(:where(.group):user-invalid &)
+group-in-range | :is(:where(.group):in-range &)
+group-out-of-range | :is(:where(.group):out-of-range &)
+group-read-only | :is(:where(.group):read-only &)
+group-empty | :is(:where(.group):empty &)
+group-focus-within | :is(:where(.group):focus-within &)
+group-hover | @media (hover: hover) { :is(:where(.group):hover &) }
+group-focus | :is(:where(.group):focus &)
+group-focus-visible | :is(:where(.group):focus-visible &)
+group-active | :is(:where(.group):active &)
+group-enabled | :is(:where(.group):enabled &)
+group-disabled | :is(:where(.group):disabled &)
+group-inert | :is(:where(.group):is([inert], [inert] *) &)
+group-ltr | :is(:where(.group):where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) &)
+group-rtl | :is(:where(.group):where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) &)
+group-dark | :is(:where(.group):is(.dark *) &)
+peer-first | :is(:where(.peer):first-child ~ &)
+peer-last | :is(:where(.peer):last-child ~ &)
+peer-only | :is(:where(.peer):only-child ~ &)
+peer-odd | :is(:where(.peer):nth-child(odd) ~ &)
+peer-even | :is(:where(.peer):nth-child(even) ~ &)
+peer-first-of-type | :is(:where(.peer):first-of-type ~ &)
+peer-last-of-type | :is(:where(.peer):last-of-type ~ &)
+peer-only-of-type | :is(:where(.peer):only-of-type ~ &)
+peer-visited | :is(:where(.peer):visited ~ &)
+peer-target | :is(:where(.peer):target ~ &)
+peer-open | :is(:where(.peer):is([open], :popover-open, :open) ~ &)
+peer-default | :is(:where(.peer):default ~ &)
+peer-checked | :is(:where(.peer):checked ~ &)
+peer-indeterminate | :is(:where(.peer):indeterminate ~ &)
+peer-placeholder-shown | :is(:where(.peer):placeholder-shown ~ &)
+peer-autofill | :is(:where(.peer):autofill ~ &)
+peer-optional | :is(:where(.peer):optional ~ &)
+peer-required | :is(:where(.peer):required ~ &)
+peer-valid | :is(:where(.peer):valid ~ &)
+peer-invalid | :is(:where(.peer):invalid ~ &)
+peer-user-valid | :is(:where(.peer):user-valid ~ &)
+peer-user-invalid | :is(:where(.peer):user-invalid ~ &)
+peer-in-range | :is(:where(.peer):in-range ~ &)
+peer-out-of-range | :is(:where(.peer):out-of-range ~ &)
+peer-read-only | :is(:where(.peer):read-only ~ &)
+peer-empty | :is(:where(.peer):empty ~ &)
+peer-focus-within | :is(:where(.peer):focus-within ~ &)
+peer-hover | @media (hover: hover) { :is(:where(.peer):hover ~ &) }
+peer-focus | :is(:where(.peer):focus ~ &)
+peer-focus-visible | :is(:where(.peer):focus-visible ~ &)
+peer-active | :is(:where(.peer):active ~ &)
+peer-enabled | :is(:where(.peer):enabled ~ &)
+peer-disabled | :is(:where(.peer):disabled ~ &)
+peer-inert | :is(:where(.peer):is([inert], [inert] *) ~ &)
+peer-ltr | :is(:where(.peer):where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) ~ &)
+peer-rtl | :is(:where(.peer):where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) ~ &)
+peer-dark | :is(:where(.peer):is(.dark *) ~ &)
+marker | & *::marker &::marker & *::-webkit-details-marker &::-webkit-details-marker
+selection | & *::selection &::selection
+hover | @media (hover: hover) { &:hover }
+in-first | :where(*:first-child) &
+in-last | :where(*:last-child) &
+in-only | :where(*:only-child) &
+in-odd | :where(*:nth-child(odd)) &
+in-even | :where(*:nth-child(even)) &
+in-first-of-type | :where(*:first-of-type) &
+in-last-of-type | :where(*:last-of-type) &
+in-only-of-type | :where(*:only-of-type) &
+in-visited | :where(*:visited) &
+in-target | :where(*:target) &
+in-open | :where(*:is([open], :popover-open, :open)) &
+in-default | :where(*:default) &
+in-checked | :where(*:checked) &
+in-indeterminate | :where(*:indeterminate) &
+in-placeholder-shown | :where(*:placeholder-shown) &
+in-autofill | :where(*:autofill) &
+in-optional | :where(*:optional) &
+in-required | :where(*:required) &
+in-valid | :where(*:valid) &
+in-invalid | :where(*:invalid) &
+in-user-valid | :where(*:user-valid) &
+in-user-invalid | :where(*:user-invalid) &
+in-in-range | :where(*:in-range) &
+in-out-of-range | :where(*:out-of-range) &
+in-read-only | :where(*:read-only) &
+in-empty | :where(*:empty) &
+in-focus-within | :where(*:focus-within) &
+in-hover | @media (hover: hover) { :where(*:hover) & }
+in-focus | :where(*:focus) &
+in-focus-visible | :where(*:focus-visible) &
+in-active | :where(*:active) &
+in-enabled | :where(*:enabled) &
+in-disabled | :where(*:disabled) &
+in-inert | :where(*:is([inert], [inert] *)) &
+in-ltr | :where(*:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *)) &
+in-rtl | :where(*:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *)) &
+in-dark | :where(*:is(.dark *)) &
+has-hover | @media (hover: hover) { &:has(*:hover) }
+has-ltr | &:has(*:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *))
+has-rtl | &:has(*:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *))
+ltr | &:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *)
+rtl | &:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *)
+starting | @starting-style 
+-end-[100%] inset-e-[-100%]
+-inset-e-[100%] inset-e-[-100%]
+-inset-s-[100%] inset-s-[-100%]
+-outline-offset-[16px] outline-offset-[-16px]
+-outline-offset-[37px] outline-offset-[-37px]
+-scale-[75%] scale-[-75%]
+-scale-x-[75%] -scale-x-75
+-scale-y-[75%] -scale-y-75
+-scale-z-[75%] -scale-z-75
+-start-[100%] inset-s-[-100%]
+-underline-offset-[16px] underline-offset-[-16px]
+-underline-offset-[37px] underline-offset-[-37px]
+bg-[8px] bg-position-[8px]
+bg-[1rem] bg-position-[1rem]
+bg-[100%] bg-position-[100%]
+bg-[auto] bg-auto
+col-span-[2] col-span-2
+col-span-[0] col-span-0
+contain-[none] contain-none
+cursor-[auto] cursor-auto
+cursor-[none] cursor-none
+end-[100%] inset-e-[100%]
+inset-e-[100%] inset-e-[100%]
+inset-s-[100%] inset-s-[100%]
+mask-b-from-[50%] mask-b-from-50%
+mask-b-from-[#fff] mask-b-from-white
+mask-b-to-[50%] mask-b-to-50%
+mask-b-to-[#fff] mask-b-to-white
+mask-conic-from-[50%] mask-conic-from-50%
+mask-conic-from-[#fff] mask-conic-from-white
+mask-conic-to-[50%] mask-conic-to-50%
+mask-conic-to-[#fff] mask-conic-to-white
+mask-l-from-[50%] mask-l-from-50%
+mask-l-from-[#fff] mask-l-from-white
+mask-l-to-[50%] mask-l-to-50%
+mask-l-to-[#fff] mask-l-to-white
+mask-linear-from-[50%] mask-linear-from-50%
+mask-linear-from-[#fff] mask-linear-from-white
+mask-linear-to-[50%] mask-linear-to-50%
+mask-linear-to-[#fff] mask-linear-to-white
+mask-[auto] mask-auto
+mask-[none] mask-none
+mask-r-from-[50%] mask-r-from-50%
+mask-r-from-[#fff] mask-r-from-white
+mask-r-to-[50%] mask-r-to-50%
+mask-r-to-[#fff] mask-r-to-white
+mask-radial-from-[50%] mask-radial-from-50%
+mask-radial-from-[#fff] mask-radial-from-white
+mask-radial-to-[50%] mask-radial-to-50%
+mask-radial-to-[#fff] mask-radial-to-white
+mask-t-from-[50%] mask-t-from-50%
+mask-t-from-[#fff] mask-t-from-white
+mask-t-to-[50%] mask-t-to-50%
+mask-t-to-[#fff] mask-t-to-white
+mask-x-from-[50%] mask-x-from-50%
+mask-x-from-[#fff] mask-x-from-white
+mask-x-to-[50%] mask-x-to-50%
+mask-x-to-[#fff] mask-x-to-white
+mask-y-from-[50%] mask-y-from-50%
+mask-y-from-[#fff] mask-y-from-white
+mask-y-to-[50%] mask-y-to-50%
+mask-y-to-[#fff] mask-y-to-white
+rotate-[0] -rotate-0
+row-span-[2] row-span-2
+row-span-[0] row-span-0
+scale-[none] scale-none
+scale-x-[75%] scale-x-75
+scale-y-[75%] scale-y-75
+scale-z-[75%] scale-z-75
+scrollbar-thumb-[#fff] scrollbar-thumb-white
+scrollbar-thumb-[var(--color-red-500)] scrollbar-thumb-red-500
+scrollbar-track-[#fff] scrollbar-track-white
+scrollbar-track-[var(--color-red-500)] scrollbar-track-red-500
+start-[100%] inset-s-[100%]
+stroke-[none] stroke-none
+transform-[none] transform-none
+[bottom:calc(calc(1_/_2_*_100%)_*_-1)] -bottom-1/2
+[inset-inline-end:-100%] [inset-inline-end:-100%]
+[inset-inline-end:-1px] [inset-inline-end:-1px]
+[inset:calc(calc(1_/_2_*_100%)_*_-1)] -inset-1/2
+[inset-block-end:calc(calc(1_/_2_*_100%)_*_-1)] -inset-be-1/2
+[inset-block-start:calc(calc(1_/_2_*_100%)_*_-1)] -inset-bs-1/2
+[inset-inline-end:calc(calc(1_/_2_*_100%)_*_-1)] -inset-e-1/2
+[inset-inline-start:calc(calc(1_/_2_*_100%)_*_-1)] -inset-s-1/2
+[inset-inline-start:-100%] [inset-inline-start:-100%]
+[inset-inline:calc(calc(1_/_2_*_100%)_*_-1)] -inset-x-1/2
+[inset-block:calc(calc(1_/_2_*_100%)_*_-1)] -inset-y-1/2
+[left:calc(calc(1_/_2_*_100%)_*_-1)] -left-1/2
+[right:calc(calc(1_/_2_*_100%)_*_-1)] -right-1/2
+[rotate:calc(0deg_*_-1)] -rotate-0
+[top:calc(calc(1_/_2_*_100%)_*_-1)] -top-1/2
+[grid-column:span_1_/_span_1] col-span-1
+[inset-inline-end:auto] [inset-inline-end:auto]
+[flex:calc(1/2_*_100%)] flex-1/2
+[inset-inline-start:auto] [inset-inline-start:auto]
+[max-width:0px] max-w-0
+[max-width:calc(var(--spacing)_*_0.5)] max-w-0.5
+[max-width:var(--spacing)] max-w-1
+[max-width:var(--container-2xl)] max-w-2xl
+[max-width:100dvh] max-w-dvh
+[max-width:100dvw] max-w-dvw
+[max-width:fit-content] max-w-fit
+[max-width:100%] max-w-full
+[max-width:var(--container-lg)] max-w-lg
+[max-width:100lvh] max-w-lvh
+[max-width:100lvw] max-w-lvw
+[max-width:max-content] max-w-max
+[max-width:var(--container-md)] max-w-md
+[max-width:min-content] max-w-min
+[max-width:none] max-w-none
+[max-width:65ch] max-w-[65ch]
+[max-width:100svh] max-w-svh
+[max-width:100svw] max-w-svw
+[max-width:var(--container-xl)] max-w-xl
+[max-width:calc(1_/_2_*_100%)] max-w-1/2
+[min-width:0px] min-w-0
+[min-width:calc(var(--spacing)_*_0.5)] min-w-0.5
+[min-width:var(--spacing)] min-w-1
+[min-width:var(--container-2xl)] min-w-2xl
+[min-width:auto] min-w-auto
+[min-width:100dvh] min-w-dvh
+[min-width:100dvw] min-w-dvw
+[min-width:fit-content] min-w-fit
+[min-width:100%] min-w-full
+[min-width:var(--container-lg)] min-w-lg
+[min-width:100lvh] min-w-lvh
+[min-width:100lvw] min-w-lvw
+[min-width:max-content] min-w-max
+[min-width:var(--container-md)] min-w-md
+[min-width:min-content] min-w-min
+[min-width:100vw] min-w-screen
+[min-width:100svh] min-w-svh
+[min-width:100svw] min-w-svw
+[min-width:var(--container-xl)] min-w-xl
+[min-width:calc(1_/_2_*_100%)] min-w-1/2
+[font-variant-numeric:normal] normal-nums
+[grid-row:span_1_/_span_1] row-span-1
+[scale:var(--tw-scale-x)_var(--tw-scale-y)_var(--tw-scale-z)] scale-3d
+[scale:none] scale-none
+[scrollbar-width:auto] scrollbar-auto
+[scrollbar-width:none] scrollbar-none
+[scrollbar-width:thin] scrollbar-thin
+[scroll-snap-type:both_var(--tw-scroll-snap-strictness)] snap-both
+[scroll-snap-type:x_var(--tw-scroll-snap-strictness)] snap-x
+[scroll-snap-type:y_var(--tw-scroll-snap-strictness)] snap-y
+[text-shadow:0px_1px_0px_var(--tw-text-shadow-color,_rgb(0_0_0_/_0.15))] text-shadow-2xs
+[text-shadow:0px_1px_2px_var(--tw-text-shadow-color,_rgb(0_0_0_/_0.1)),_0px_3px_2px_var(--tw-text-shadow-color,_rgb(0_0_0_/_0.1)),_0px_4px_8px_var(--tw-text-shadow-color,_rgb(0_0_0_/_0.1))] text-shadow-lg
+[touch-action:auto] touch-auto
+[touch-action:manipulation] touch-manipulation
+[touch-action:none] touch-none
+[transform:var(--tw-rotate-x,_)_var(--tw-rotate-y,_)_var(--tw-rotate-z,_)_var(--tw-skew-x,_)_var(--tw-skew-y,_)] [transform:var(--tw-rotate-x,)_var(--tw-rotate-y,)_var(--tw-rotate-z,)_var(--tw-skew-x,)_var(--tw-skew-y,)]
+[transform:translateZ(0)_var(--tw-rotate-x,_)_var(--tw-rotate-y,_)_var(--tw-rotate-z,_)_var(--tw-skew-x,_)_var(--tw-skew-y,_)] transform-gpu
+[transition-property:none] transition-none
+[translate:var(--tw-translate-x)_var(--tw-translate-y)_var(--tw-translate-z)] translate-3d
+[translate:none] translate-none
+[:is(&_>_*)]:flex *:flex
+[:is(&_*)]:flex **:flex
+[&:not(*:first-child)]:flex [&:not(*:first-child)]:flex
+[&:not(*:last-child)]:flex [&:not(*:last-child)]:flex
+[&:not(*:only-child)]:flex [&:not(*:only-child)]:flex
+[&:not(*:nth-child(odd))]:flex [&:not(*:nth-child(odd))]:flex
+[&:not(*:nth-child(even))]:flex [&:not(*:nth-child(even))]:flex
+[&:not(*:first-of-type)]:flex [&:not(*:first-of-type)]:flex
+[&:not(*:last-of-type)]:flex [&:not(*:last-of-type)]:flex
+[&:not(*:only-of-type)]:flex [&:not(*:only-of-type)]:flex
+[&:not(*:visited)]:flex [&:not(*:visited)]:flex
+[&:not(*:target)]:flex [&:not(*:target)]:flex
+[&:not(*:is([open],_:popover-open,_:open))]:flex [&:not(*:is([open],_:popover-open,_:open))]:flex
+[&:not(*:default)]:flex [&:not(*:default)]:flex
+[&:not(*:checked)]:flex [&:not(*:checked)]:flex
+[&:not(*:indeterminate)]:flex [&:not(*:indeterminate)]:flex
+[&:not(*:placeholder-shown)]:flex [&:not(*:placeholder-shown)]:flex
+[&:not(*:autofill)]:flex [&:not(*:autofill)]:flex
+[&:not(*:optional)]:flex [&:not(*:optional)]:flex
+[&:not(*:required)]:flex [&:not(*:required)]:flex
+[&:not(*:valid)]:flex [&:not(*:valid)]:flex
+[&:not(*:invalid)]:flex [&:not(*:invalid)]:flex
+[&:not(*:user-valid)]:flex [&:not(*:user-valid)]:flex
+[&:not(*:user-invalid)]:flex [&:not(*:user-invalid)]:flex
+[&:not(*:in-range)]:flex [&:not(*:in-range)]:flex
+[&:not(*:out-of-range)]:flex [&:not(*:out-of-range)]:flex
+[&:not(*:read-only)]:flex [&:not(*:read-only)]:flex
+[&:not(*:empty)]:flex [&:not(*:empty)]:flex
+[&:not(*:focus-within)]:flex [&:not(*:focus-within)]:flex
+[&:not(*:focus)]:flex [&:not(*:focus)]:flex
+[&:not(*:focus-visible)]:flex [&:not(*:focus-visible)]:flex
+[&:not(*:active)]:flex [&:not(*:active)]:flex
+[&:not(*:enabled)]:flex [&:not(*:enabled)]:flex
+[&:not(*:disabled)]:flex [&:not(*:disabled)]:flex
+[&:not(*:is([inert],_[inert]_*))]:flex [&:not(*:is([inert],[inert]_*))]:flex
+[@media_not_(prefers-reduced-motion:_no-preference)]:flex not-motion-safe:flex
+[@media_not_(prefers-reduced-motion:_reduce)]:flex not-motion-reduce:flex
+[@media_not_(prefers-contrast:_more)]:flex not-contrast-more:flex
+[@media_not_(prefers-contrast:_less)]:flex not-contrast-less:flex
+[@media_not_(width_>=_40rem)]:flex not-sm:flex
+[@media_not_(width_>=_48rem)]:flex not-md:flex
+[@media_not_(width_>=_64rem)]:flex not-lg:flex
+[@media_not_(width_>=_80rem)]:flex not-xl:flex
+[@media_not_(width_>=_96rem)]:flex not-2xl:flex
+[@media_not_(orientation:_portrait)]:flex not-portrait:flex
+[@media_not_(orientation:_landscape)]:flex not-landscape:flex
+[&:not(*:where(:dir(ltr),_[dir="ltr"],_[dir="ltr"]_*))]:flex [&:not(*:where(:dir(ltr),[dir="ltr"],[dir="ltr"]_*))]:flex
+[&:not(*:where(:dir(rtl),_[dir="rtl"],_[dir="rtl"]_*))]:flex [&:not(*:where(:dir(rtl),[dir="rtl"],[dir="rtl"]_*))]:flex
+[&:not(*:is(.dark_*))]:flex [&:not(*:is(.dark_*))]:flex
+[@media_not_print]:flex not-print:flex
+[@media_not_(forced-colors:_active)]:flex not-forced-colors:flex
+[@media_not_(inverted-colors:_inverted)]:flex not-inverted-colors:flex
+[@media_not_(pointer:_none)]:flex not-pointer-none:flex
+[@media_not_(pointer:_coarse)]:flex not-pointer-coarse:flex
+[@media_not_(pointer:_fine)]:flex not-pointer-fine:flex
+[@media_not_(any-pointer:_none)]:flex not-any-pointer-none:flex
+[@media_not_(any-pointer:_coarse)]:flex not-any-pointer-coarse:flex
+[@media_not_(any-pointer:_fine)]:flex not-any-pointer-fine:flex
+[@media_not_(scripting:_none)]:flex not-noscript:flex
+[:is(:where(.group):is([inert],_[inert]_*)_&)]:flex [:is(:where(.group):is([inert],[inert]_*)_&)]:flex
+[:is(:where(.group):where(:dir(ltr),_[dir="ltr"],_[dir="ltr"]_*)_&)]:flex [:is(:where(.group):where(:dir(ltr),[dir="ltr"],[dir="ltr"]_*)_&)]:flex
+[:is(:where(.group):where(:dir(rtl),_[dir="rtl"],_[dir="rtl"]_*)_&)]:flex [:is(:where(.group):where(:dir(rtl),[dir="rtl"],[dir="rtl"]_*)_&)]:flex
+[:is(:where(.peer):first-child_~_&)]:flex [:is(:where(.peer):first-child~&)]:flex
+[:is(:where(.peer):last-child_~_&)]:flex [:is(:where(.peer):last-child~&)]:flex
+[:is(:where(.peer):only-child_~_&)]:flex [:is(:where(.peer):only-child~&)]:flex
+[:is(:where(.peer):nth-child(odd)_~_&)]:flex [:is(:where(.peer):nth-child(odd)~&)]:flex
+[:is(:where(.peer):nth-child(even)_~_&)]:flex [:is(:where(.peer):nth-child(even)~&)]:flex
+[:is(:where(.peer):first-of-type_~_&)]:flex [:is(:where(.peer):first-of-type~&)]:flex
+[:is(:where(.peer):last-of-type_~_&)]:flex [:is(:where(.peer):last-of-type~&)]:flex
+[:is(:where(.peer):only-of-type_~_&)]:flex [:is(:where(.peer):only-of-type~&)]:flex
+[:is(:where(.peer):visited_~_&)]:flex [:is(:where(.peer):visited~&)]:flex
+[:is(:where(.peer):target_~_&)]:flex [:is(:where(.peer):target~&)]:flex
+[:is(:where(.peer):is([open],_:popover-open,_:open)_~_&)]:flex [:is(:where(.peer):is([open],_:popover-open,_:open)~&)]:flex
+[:is(:where(.peer):default_~_&)]:flex [:is(:where(.peer):default~&)]:flex
+[:is(:where(.peer):checked_~_&)]:flex [:is(:where(.peer):checked~&)]:flex
+[:is(:where(.peer):indeterminate_~_&)]:flex [:is(:where(.peer):indeterminate~&)]:flex
+[:is(:where(.peer):placeholder-shown_~_&)]:flex [:is(:where(.peer):placeholder-shown~&)]:flex
+[:is(:where(.peer):autofill_~_&)]:flex [:is(:where(.peer):autofill~&)]:flex
+[:is(:where(.peer):optional_~_&)]:flex [:is(:where(.peer):optional~&)]:flex
+[:is(:where(.peer):required_~_&)]:flex [:is(:where(.peer):required~&)]:flex
+[:is(:where(.peer):valid_~_&)]:flex [:is(:where(.peer):valid~&)]:flex
+[:is(:where(.peer):invalid_~_&)]:flex [:is(:where(.peer):invalid~&)]:flex
+[:is(:where(.peer):user-valid_~_&)]:flex [:is(:where(.peer):user-valid~&)]:flex
+[:is(:where(.peer):user-invalid_~_&)]:flex [:is(:where(.peer):user-invalid~&)]:flex
+[:is(:where(.peer):in-range_~_&)]:flex [:is(:where(.peer):in-range~&)]:flex
+[:is(:where(.peer):out-of-range_~_&)]:flex [:is(:where(.peer):out-of-range~&)]:flex
+[:is(:where(.peer):read-only_~_&)]:flex [:is(:where(.peer):read-only~&)]:flex
+[:is(:where(.peer):empty_~_&)]:flex [:is(:where(.peer):empty~&)]:flex
+[:is(:where(.peer):focus-within_~_&)]:flex [:is(:where(.peer):focus-within~&)]:flex
+[:is(:where(.peer):focus_~_&)]:flex [:is(:where(.peer):focus~&)]:flex
+[:is(:where(.peer):focus-visible_~_&)]:flex [:is(:where(.peer):focus-visible~&)]:flex
+[:is(:where(.peer):active_~_&)]:flex [:is(:where(.peer):active~&)]:flex
+[:is(:where(.peer):enabled_~_&)]:flex [:is(:where(.peer):enabled~&)]:flex
+[:is(:where(.peer):disabled_~_&)]:flex [:is(:where(.peer):disabled~&)]:flex
+[:is(:where(.peer):is([inert],_[inert]_*)_~_&)]:flex [:is(:where(.peer):is([inert],[inert]_*)~&)]:flex
+[:is(:where(.peer):where(:dir(ltr),_[dir="ltr"],_[dir="ltr"]_*)_~_&)]:flex [:is(:where(.peer):where(:dir(ltr),[dir="ltr"],[dir="ltr"]_*)~&)]:flex
+[:is(:where(.peer):where(:dir(rtl),_[dir="rtl"],_[dir="rtl"]_*)_~_&)]:flex [:is(:where(.peer):where(:dir(rtl),[dir="rtl"],[dir="rtl"]_*)~&)]:flex
+[:is(:where(.peer):is(.dark_*)_~_&)]:flex [:is(:where(.peer):is(.dark_*)~&)]:flex
+[:where(*:is([inert],_[inert]_*))_&]:flex [:where(*:is([inert],[inert]_*))_&]:flex
+[:where(*:where(:dir(ltr),_[dir="ltr"],_[dir="ltr"]_*))_&]:flex [:where(*:where(:dir(ltr),[dir="ltr"],[dir="ltr"]_*))_&]:flex
+[:where(*:where(:dir(rtl),_[dir="rtl"],_[dir="rtl"]_*))_&]:flex [:where(*:where(:dir(rtl),[dir="rtl"],[dir="rtl"]_*))_&]:flex
+[&:has(*:first-child)]:flex [&:has(*:first-child)]:flex
+[&:has(*:last-child)]:flex [&:has(*:last-child)]:flex
+[&:has(*:only-child)]:flex [&:has(*:only-child)]:flex
+[&:has(*:nth-child(odd))]:flex [&:has(*:nth-child(odd))]:flex
+[&:has(*:nth-child(even))]:flex [&:has(*:nth-child(even))]:flex
+[&:has(*:first-of-type)]:flex [&:has(*:first-of-type)]:flex
+[&:has(*:last-of-type)]:flex [&:has(*:last-of-type)]:flex
+[&:has(*:only-of-type)]:flex [&:has(*:only-of-type)]:flex
+[&:has(*:visited)]:flex [&:has(*:visited)]:flex
+[&:has(*:target)]:flex [&:has(*:target)]:flex
+[&:has(*:is([open],_:popover-open,_:open))]:flex [&:has(*:is([open],_:popover-open,_:open))]:flex
+[&:has(*:default)]:flex [&:has(*:default)]:flex
+[&:has(*:checked)]:flex [&:has(*:checked)]:flex
+[&:has(*:indeterminate)]:flex [&:has(*:indeterminate)]:flex
+[&:has(*:placeholder-shown)]:flex [&:has(*:placeholder-shown)]:flex
+[&:has(*:autofill)]:flex [&:has(*:autofill)]:flex
+[&:has(*:optional)]:flex [&:has(*:optional)]:flex
+[&:has(*:required)]:flex [&:has(*:required)]:flex
+[&:has(*:valid)]:flex [&:has(*:valid)]:flex
+[&:has(*:invalid)]:flex [&:has(*:invalid)]:flex
+[&:has(*:user-valid)]:flex [&:has(*:user-valid)]:flex
+[&:has(*:user-invalid)]:flex [&:has(*:user-invalid)]:flex
+[&:has(*:in-range)]:flex [&:has(*:in-range)]:flex
+[&:has(*:out-of-range)]:flex [&:has(*:out-of-range)]:flex
+[&:has(*:read-only)]:flex [&:has(*:read-only)]:flex
+[&:has(*:empty)]:flex [&:has(*:empty)]:flex
+[&:has(*:focus-within)]:flex [&:has(*:focus-within)]:flex
+[&:has(*:focus)]:flex [&:has(*:focus)]:flex
+[&:has(*:focus-visible)]:flex [&:has(*:focus-visible)]:flex
+[&:has(*:active)]:flex [&:has(*:active)]:flex
+[&:has(*:enabled)]:flex [&:has(*:enabled)]:flex
+[&:has(*:disabled)]:flex [&:has(*:disabled)]:flex
+[&:has(*:is([inert],_[inert]_*))]:flex [&:has(*:is([inert],[inert]_*))]:flex
+[&:has(*:where(:dir(ltr),_[dir="ltr"],_[dir="ltr"]_*))]:flex [&:has(*:where(:dir(ltr),[dir="ltr"],[dir="ltr"]_*))]:flex
+[&:has(*:where(:dir(rtl),_[dir="rtl"],_[dir="rtl"]_*))]:flex [&:has(*:where(:dir(rtl),[dir="rtl"],[dir="rtl"]_*))]:flex
+[&:has(*:is(.dark_*))]:flex [&:has(*:is(.dark_*))]:flex
+[&:where(:dir(ltr),_[dir="ltr"],_[dir="ltr"]_*)]:flex ltr:flex
+[&:where(:dir(rtl),_[dir="rtl"],_[dir="rtl"]_*)]:flex rtl:flex
+[&:is(.dark_*)]:flex dark:flex

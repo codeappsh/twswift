@@ -1,0 +1,333 @@
+* | :is(& > *)
+** | :is(& *)
+not-first | &:not(*:first-child)
+not-last | &:not(*:last-child)
+not-only | &:not(*:only-child)
+not-odd | &:not(*:nth-child(odd))
+not-even | &:not(*:nth-child(even))
+not-first-of-type | &:not(*:first-of-type)
+not-last-of-type | &:not(*:last-of-type)
+not-only-of-type | &:not(*:only-of-type)
+not-visited | &:not(*:visited)
+not-target | &:not(*:target)
+not-open | &:not(*:is([open], :popover-open, :open))
+not-default | &:not(*:default)
+not-checked | &:not(*:checked)
+not-indeterminate | &:not(*:indeterminate)
+not-placeholder-shown | &:not(*:placeholder-shown)
+not-autofill | &:not(*:autofill)
+not-optional | &:not(*:optional)
+not-required | &:not(*:required)
+not-valid | &:not(*:valid)
+not-invalid | &:not(*:invalid)
+not-user-valid | &:not(*:user-valid)
+not-user-invalid | &:not(*:user-invalid)
+not-in-range | &:not(*:in-range)
+not-out-of-range | &:not(*:out-of-range)
+not-read-only | &:not(*:read-only)
+not-empty | &:not(*:empty)
+not-focus-within | &:not(*:focus-within)
+not-hover | &:not(*:hover) @media not (hover: hover)
+not-focus | &:not(*:focus)
+not-focus-visible | &:not(*:focus-visible)
+not-active | &:not(*:active)
+not-enabled | &:not(*:enabled)
+not-disabled | &:not(*:disabled)
+not-inert | &:not(*:is([inert], [inert] *))
+not-motion-safe | @media not (prefers-reduced-motion: no-preference)
+not-motion-reduce | @media not (prefers-reduced-motion: reduce)
+not-contrast-more | @media not (prefers-contrast: more)
+not-contrast-less | @media not (prefers-contrast: less)
+not-sm | @media not (width >= 40rem)
+not-md | @media not (width >= 48rem)
+not-lg | @media not (width >= 64rem)
+not-xl | @media not (width >= 80rem)
+not-2xl | @media not (width >= 96rem)
+not-portrait | @media not (orientation: portrait)
+not-landscape | @media not (orientation: landscape)
+not-ltr | &:not(*:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *))
+not-rtl | &:not(*:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *))
+not-dark | &:not(*:is(.dark *))
+not-print | @media not print
+not-forced-colors | @media not (forced-colors: active)
+not-inverted-colors | @media not (inverted-colors: inverted)
+not-pointer-none | @media not (pointer: none)
+not-pointer-coarse | @media not (pointer: coarse)
+not-pointer-fine | @media not (pointer: fine)
+not-any-pointer-none | @media not (any-pointer: none)
+not-any-pointer-coarse | @media not (any-pointer: coarse)
+not-any-pointer-fine | @media not (any-pointer: fine)
+not-noscript | @media not (scripting: none)
+group-first | :is(:where(.group):first-child &)
+group-last | :is(:where(.group):last-child &)
+group-only | :is(:where(.group):only-child &)
+group-odd | :is(:where(.group):nth-child(odd) &)
+group-even | :is(:where(.group):nth-child(even) &)
+group-first-of-type | :is(:where(.group):first-of-type &)
+group-last-of-type | :is(:where(.group):last-of-type &)
+group-only-of-type | :is(:where(.group):only-of-type &)
+group-visited | :is(:where(.group):visited &)
+group-target | :is(:where(.group):target &)
+group-open | :is(:where(.group):is([open], :popover-open, :open) &)
+group-default | :is(:where(.group):default &)
+group-checked | :is(:where(.group):checked &)
+group-indeterminate | :is(:where(.group):indeterminate &)
+group-placeholder-shown | :is(:where(.group):placeholder-shown &)
+group-autofill | :is(:where(.group):autofill &)
+group-optional | :is(:where(.group):optional &)
+group-required | :is(:where(.group):required &)
+group-valid | :is(:where(.group):valid &)
+group-invalid | :is(:where(.group):invalid &)
+group-user-valid | :is(:where(.group):user-valid &)
+group-user-invalid | :is(:where(.group):user-invalid &)
+group-in-range | :is(:where(.group):in-range &)
+group-out-of-range | :is(:where(.group):out-of-range &)
+group-read-only | :is(:where(.group):read-only &)
+group-empty | :is(:where(.group):empty &)
+group-focus-within | :is(:where(.group):focus-within &)
+group-hover | @media (hover: hover) { :is(:where(.group):hover &) }
+group-focus | :is(:where(.group):focus &)
+group-focus-visible | :is(:where(.group):focus-visible &)
+group-active | :is(:where(.group):active &)
+group-enabled | :is(:where(.group):enabled &)
+group-disabled | :is(:where(.group):disabled &)
+group-inert | :is(:where(.group):is([inert], [inert] *) &)
+group-ltr | :is(:where(.group):where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) &)
+group-rtl | :is(:where(.group):where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) &)
+group-dark | :is(:where(.group):is(.dark *) &)
+peer-first | :is(:where(.peer):first-child ~ &)
+peer-last | :is(:where(.peer):last-child ~ &)
+peer-only | :is(:where(.peer):only-child ~ &)
+peer-odd | :is(:where(.peer):nth-child(odd) ~ &)
+peer-even | :is(:where(.peer):nth-child(even) ~ &)
+peer-first-of-type | :is(:where(.peer):first-of-type ~ &)
+peer-last-of-type | :is(:where(.peer):last-of-type ~ &)
+peer-only-of-type | :is(:where(.peer):only-of-type ~ &)
+peer-visited | :is(:where(.peer):visited ~ &)
+peer-target | :is(:where(.peer):target ~ &)
+peer-open | :is(:where(.peer):is([open], :popover-open, :open) ~ &)
+peer-default | :is(:where(.peer):default ~ &)
+peer-checked | :is(:where(.peer):checked ~ &)
+peer-indeterminate | :is(:where(.peer):indeterminate ~ &)
+peer-placeholder-shown | :is(:where(.peer):placeholder-shown ~ &)
+peer-autofill | :is(:where(.peer):autofill ~ &)
+peer-optional | :is(:where(.peer):optional ~ &)
+peer-required | :is(:where(.peer):required ~ &)
+peer-valid | :is(:where(.peer):valid ~ &)
+peer-invalid | :is(:where(.peer):invalid ~ &)
+peer-user-valid | :is(:where(.peer):user-valid ~ &)
+peer-user-invalid | :is(:where(.peer):user-invalid ~ &)
+peer-in-range | :is(:where(.peer):in-range ~ &)
+peer-out-of-range | :is(:where(.peer):out-of-range ~ &)
+peer-read-only | :is(:where(.peer):read-only ~ &)
+peer-empty | :is(:where(.peer):empty ~ &)
+peer-focus-within | :is(:where(.peer):focus-within ~ &)
+peer-hover | @media (hover: hover) { :is(:where(.peer):hover ~ &) }
+peer-focus | :is(:where(.peer):focus ~ &)
+peer-focus-visible | :is(:where(.peer):focus-visible ~ &)
+peer-active | :is(:where(.peer):active ~ &)
+peer-enabled | :is(:where(.peer):enabled ~ &)
+peer-disabled | :is(:where(.peer):disabled ~ &)
+peer-inert | :is(:where(.peer):is([inert], [inert] *) ~ &)
+peer-ltr | :is(:where(.peer):where(:dir(ltr), [dir="ltr"], [dir="ltr"] *) ~ &)
+peer-rtl | :is(:where(.peer):where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) ~ &)
+peer-dark | :is(:where(.peer):is(.dark *) ~ &)
+first-letter | &::first-letter
+first-line | &::first-line
+marker | & *::marker &::marker & *::-webkit-details-marker &::-webkit-details-marker
+selection | & *::selection &::selection
+file | &::file-selector-button
+placeholder | &::placeholder
+backdrop | &::backdrop
+details-content | &::details-content
+first | &:first-child
+last | &:last-child
+only | &:only-child
+odd | &:nth-child(odd)
+even | &:nth-child(even)
+first-of-type | &:first-of-type
+last-of-type | &:last-of-type
+only-of-type | &:only-of-type
+visited | &:visited
+target | &:target
+open | &:is([open], :popover-open, :open)
+default | &:default
+checked | &:checked
+indeterminate | &:indeterminate
+placeholder-shown | &:placeholder-shown
+autofill | &:autofill
+optional | &:optional
+required | &:required
+valid | &:valid
+invalid | &:invalid
+user-valid | &:user-valid
+user-invalid | &:user-invalid
+in-range | &:in-range
+out-of-range | &:out-of-range
+read-only | &:read-only
+empty | &:empty
+focus-within | &:focus-within
+hover | @media (hover: hover) { &:hover }
+focus | &:focus
+focus-visible | &:focus-visible
+active | &:active
+enabled | &:enabled
+disabled | &:disabled
+inert | &:is([inert], [inert] *)
+in-first | :where(*:first-child) &
+in-last | :where(*:last-child) &
+in-only | :where(*:only-child) &
+in-odd | :where(*:nth-child(odd)) &
+in-even | :where(*:nth-child(even)) &
+in-first-of-type | :where(*:first-of-type) &
+in-last-of-type | :where(*:last-of-type) &
+in-only-of-type | :where(*:only-of-type) &
+in-visited | :where(*:visited) &
+in-target | :where(*:target) &
+in-open | :where(*:is([open], :popover-open, :open)) &
+in-default | :where(*:default) &
+in-checked | :where(*:checked) &
+in-indeterminate | :where(*:indeterminate) &
+in-placeholder-shown | :where(*:placeholder-shown) &
+in-autofill | :where(*:autofill) &
+in-optional | :where(*:optional) &
+in-required | :where(*:required) &
+in-valid | :where(*:valid) &
+in-invalid | :where(*:invalid) &
+in-user-valid | :where(*:user-valid) &
+in-user-invalid | :where(*:user-invalid) &
+in-in-range | :where(*:in-range) &
+in-out-of-range | :where(*:out-of-range) &
+in-read-only | :where(*:read-only) &
+in-empty | :where(*:empty) &
+in-focus-within | :where(*:focus-within) &
+in-hover | @media (hover: hover) { :where(*:hover) & }
+in-focus | :where(*:focus) &
+in-focus-visible | :where(*:focus-visible) &
+in-active | :where(*:active) &
+in-enabled | :where(*:enabled) &
+in-disabled | :where(*:disabled) &
+in-inert | :where(*:is([inert], [inert] *)) &
+in-ltr | :where(*:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *)) &
+in-rtl | :where(*:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *)) &
+in-dark | :where(*:is(.dark *)) &
+has-first | &:has(*:first-child)
+has-last | &:has(*:last-child)
+has-only | &:has(*:only-child)
+has-odd | &:has(*:nth-child(odd))
+has-even | &:has(*:nth-child(even))
+has-first-of-type | &:has(*:first-of-type)
+has-last-of-type | &:has(*:last-of-type)
+has-only-of-type | &:has(*:only-of-type)
+has-visited | &:has(*:visited)
+has-target | &:has(*:target)
+has-open | &:has(*:is([open], :popover-open, :open))
+has-default | &:has(*:default)
+has-checked | &:has(*:checked)
+has-indeterminate | &:has(*:indeterminate)
+has-placeholder-shown | &:has(*:placeholder-shown)
+has-autofill | &:has(*:autofill)
+has-optional | &:has(*:optional)
+has-required | &:has(*:required)
+has-valid | &:has(*:valid)
+has-invalid | &:has(*:invalid)
+has-user-valid | &:has(*:user-valid)
+has-user-invalid | &:has(*:user-invalid)
+has-in-range | &:has(*:in-range)
+has-out-of-range | &:has(*:out-of-range)
+has-read-only | &:has(*:read-only)
+has-empty | &:has(*:empty)
+has-focus-within | &:has(*:focus-within)
+has-hover | @media (hover: hover) { &:has(*:hover) }
+has-focus | &:has(*:focus)
+has-focus-visible | &:has(*:focus-visible)
+has-active | &:has(*:active)
+has-enabled | &:has(*:enabled)
+has-disabled | &:has(*:disabled)
+has-inert | &:has(*:is([inert], [inert] *))
+has-ltr | &:has(*:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *))
+has-rtl | &:has(*:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *))
+has-dark | &:has(*:is(.dark *))
+aria-busy | &[aria-busy="true"]
+aria-checked | &[aria-checked="true"]
+aria-disabled | &[aria-disabled="true"]
+aria-expanded | &[aria-expanded="true"]
+aria-hidden | &[aria-hidden="true"]
+aria-pressed | &[aria-pressed="true"]
+aria-readonly | &[aria-readonly="true"]
+aria-required | &[aria-required="true"]
+aria-selected | &[aria-selected="true"]
+motion-safe | @media (prefers-reduced-motion: no-preference)
+motion-reduce | @media (prefers-reduced-motion: reduce)
+contrast-more | @media (prefers-contrast: more)
+contrast-less | @media (prefers-contrast: less)
+max-sm | @media (width < 40rem)
+max-md | @media (width < 48rem)
+max-lg | @media (width < 64rem)
+max-xl | @media (width < 80rem)
+max-2xl | @media (width < 96rem)
+sm | @media (width >= 40rem)
+md | @media (width >= 48rem)
+lg | @media (width >= 64rem)
+xl | @media (width >= 80rem)
+2xl | @media (width >= 96rem)
+min-sm | @media (width >= 40rem)
+min-md | @media (width >= 48rem)
+min-lg | @media (width >= 64rem)
+min-xl | @media (width >= 80rem)
+min-2xl | @media (width >= 96rem)
+@max-3xs | @container (width < 16rem)
+@max-2xs | @container (width < 18rem)
+@max-xs | @container (width < 20rem)
+@max-sm | @container (width < 24rem)
+@max-md | @container (width < 28rem)
+@max-lg | @container (width < 32rem)
+@max-xl | @container (width < 36rem)
+@max-2xl | @container (width < 42rem)
+@max-3xl | @container (width < 48rem)
+@max-4xl | @container (width < 56rem)
+@max-5xl | @container (width < 64rem)
+@max-6xl | @container (width < 72rem)
+@max-7xl | @container (width < 80rem)
+@3xs | @container (width >= 16rem)
+@2xs | @container (width >= 18rem)
+@xs | @container (width >= 20rem)
+@sm | @container (width >= 24rem)
+@md | @container (width >= 28rem)
+@lg | @container (width >= 32rem)
+@xl | @container (width >= 36rem)
+@2xl | @container (width >= 42rem)
+@3xl | @container (width >= 48rem)
+@4xl | @container (width >= 56rem)
+@5xl | @container (width >= 64rem)
+@6xl | @container (width >= 72rem)
+@7xl | @container (width >= 80rem)
+@min-3xs | @container (width >= 16rem)
+@min-2xs | @container (width >= 18rem)
+@min-xs | @container (width >= 20rem)
+@min-sm | @container (width >= 24rem)
+@min-md | @container (width >= 28rem)
+@min-lg | @container (width >= 32rem)
+@min-xl | @container (width >= 36rem)
+@min-2xl | @container (width >= 42rem)
+@min-3xl | @container (width >= 48rem)
+@min-4xl | @container (width >= 56rem)
+@min-5xl | @container (width >= 64rem)
+@min-6xl | @container (width >= 72rem)
+@min-7xl | @container (width >= 80rem)
+portrait | @media (orientation: portrait)
+landscape | @media (orientation: landscape)
+ltr | &:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *)
+rtl | &:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *)
+dark | &:is(.dark *)
+starting | @starting-style 
+print | @media print
+forced-colors | @media (forced-colors: active)
+inverted-colors | @media (inverted-colors: inverted)
+pointer-none | @media (pointer: none)
+pointer-coarse | @media (pointer: coarse)
+pointer-fine | @media (pointer: fine)
+any-pointer-none | @media (any-pointer: none)
+any-pointer-coarse | @media (any-pointer: coarse)
+any-pointer-fine | @media (any-pointer: fine)
+noscript | @media (scripting: none)
