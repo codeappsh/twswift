@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-brand: #ff6600;
+}
+
+@utility card {
+  padding: 1rem;
+  container-type: size;
+}
