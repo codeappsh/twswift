@@ -1,0 +1,30 @@
+{
+  "name": "@codeappsh/twswift",
+  "version": "0.1.0",
+  "description": "Finds and fixes Tailwind CSS classes that have a better name",
+  "keywords": ["tailwind", "tailwindcss", "lint", "codemod", "swift", "macos"],
+  "author": "codeapp.sh",
+  "license": "MIT",
+  "homepage": "https://github.com/codeappsh/twswift",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codeappsh/twswift.git"
+  },
+  "type": "module",
+  "bin": {
+    "twswift": "bin/twswift.mjs"
+  },
+  "files": ["bin", "NOTICE.md"],
+  "engines": {
+    "node": ">=16.20.0"
+  },
+  "optionalDependencies": {
+    "@codeappsh/twswift-darwin-arm64": "0.1.0"
+  },
+  "scripts": {
+    "prepublishOnly": "node ../build.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

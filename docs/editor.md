@@ -22,6 +22,18 @@ Give `suggestions` only the part after the last variant: `p-4` of `hover:p-4`. E
 
 `name(for:)` takes a whole class with its variants. It gives nil when the class is fine as it is, or when it isn't one.
 
+## Class names in a file
+
+`ClassName.all` finds the classes in a file, with their places. It knows JSX, HTML, Vue, Svelte, Astro, stylesheets and most templates. `ClassName.replace` puts other names in their place.
+
+```swift
+let classes = ClassName.all(in: text, fileExtension: "tsx")
+let better = Dictionary(classes.compactMap { item in betterNames.name(for: item.name).map { (item.name, $0) } }) { first, _ in first }
+let fixed = ClassName.replace(classes, in: text, with: better)
+```
+
+In a project with several stylesheets, `TailwindStylesheet.nearest(to:among:)` says which one a file belongs to.
+
 ## What it doesn't know
 
 - Plugins written in JavaScript.

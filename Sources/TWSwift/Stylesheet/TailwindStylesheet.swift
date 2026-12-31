@@ -27,6 +27,9 @@ public struct TailwindStylesheet: Sendable {
         !files.isEmpty && files.allSatisfy { Self.date(of: $0.key) == $0.value } && !missing.contains { $0.target.flatMap(Self.date) != nil }
     }
 
+    /// The imports that weren't found. With `tailwindcss` among them, the project's packages aren't installed.
+    public var missingImports: [String] { missing.map(\.path) }
+
     private static func date(of url: URL) -> Date? {
         (try? FileManager.default.attributesOfItem(atPath: url.path))?[.modificationDate] as? Date
     }

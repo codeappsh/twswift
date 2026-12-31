@@ -1,0 +1,22 @@
+{
+  "name": "@codeappsh/twswift-darwin-arm64",
+  "version": "0.1.0",
+  "description": "The Mac program of @codeappsh/twswift",
+  "author": "codeapp.sh",
+  "license": "MIT",
+  "homepage": "https://github.com/codeappsh/twswift",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codeappsh/twswift.git"
+  },
+  "os": ["darwin"],
+  "cpu": ["arm64"],
+  "files": ["twswift", "twswift_TWSwift.bundle", "NOTICE.md"],
+  "preferUnplugged": true,
+  "scripts": {
+    "prepublishOnly": "node ../build.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
