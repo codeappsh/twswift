@@ -1,6 +1,6 @@
 import Foundation
 
-/// Finds class names with a better name in a project, and replaces them with `--fix`.
+/// Finds the classes in a project that can be fixed, and fixes them with `--fix`.
 ///
 /// Ends with 0 when there are none left, with 1 when some were found, and with 2 when it couldn't look.
 @main
@@ -8,8 +8,8 @@ struct Command {
     static let usage = """
         usage: npx twswift [--fix] [<file or folder>...]
 
-        Finds Tailwind classes that have a shorter or newer name, such as w-4 for w-[16px].
-        Only shows them. With --fix it replaces them in the files. Looks in this folder, or in the ones you name.
+        Replaces custom values and old names of Tailwind classes with standard classes, such as w-[16px] with w-4.
+        Only shows them. With --fix it changes the files. Looks in this folder, or in the ones you name.
         """
 
     static func main() async {
@@ -36,11 +36,11 @@ struct Command {
     }
 
     private static func finish(_ found: [FixableFile], fixed: Bool) {
-        guard !found.isEmpty else { return print("All Tailwind classes have their best name.") }
+        guard !found.isEmpty else { return print("No classes to fix.") }
         let classes = count(found.map(\.changes.count).reduce(0, +), "class", "classes")
         let files = count(found.count, "file", "files")
         if fixed { return print("Replaced \(classes) in \(files).") }
-        print("Found \(classes) with a better name in \(files). Add --fix to replace them.")
+        print("Found \(classes) to fix in \(files). Add --fix to fix them.")
         exit(1)
     }
 
