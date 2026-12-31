@@ -7,8 +7,8 @@ Finds [Tailwind CSS](https://tailwindcss.com) 4 classes that have a better name,
 In a project that uses Tailwind CSS 4:
 
 ```bash
-npx @codeappsh/twswift        # shows what could be better
-npx @codeappsh/twswift --fix  # replaces it in your files
+npx twswift        # shows what could be better
+npx twswift --fix  # replaces it in your files
 ```
 
 It knows your project's own colors and sizes, and leaves out what git ignores. Name files or folders to only look there.

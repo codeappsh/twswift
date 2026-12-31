@@ -6,7 +6,7 @@ import Foundation
 @main
 struct Command {
     static let usage = """
-        usage: twswift [--fix] [<file or folder>...]
+        usage: npx twswift [--fix] [<file or folder>...]
 
         Finds Tailwind classes that have a shorter or newer name, such as w-4 for w-[16px].
         Only shows them. With --fix it replaces them in the files. Looks in this folder, or in the ones you name.

@@ -1,5 +1,5 @@
 {
-  "name": "@codeappsh/twswift",
+  "name": "twswift",
   "version": "0.1.0",
   "description": "Finds and fixes Tailwind CSS classes that have a better name",
   "keywords": ["tailwind", "tailwindcss", "lint", "codemod", "swift", "macos"],

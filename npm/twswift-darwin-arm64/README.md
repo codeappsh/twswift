@@ -1,1 +1,1 @@
-The Mac program of [@codeappsh/twswift](https://www.npmjs.com/package/@codeappsh/twswift). Install that one.
+The Mac program of [twswift](https://www.npmjs.com/package/twswift). Install that one.

@@ -1,7 +1,7 @@
 {
   "name": "@codeappsh/twswift-darwin-arm64",
   "version": "0.1.0",
-  "description": "The Mac program of @codeappsh/twswift",
+  "description": "The Mac program of twswift",
   "author": "codeapp.sh",
   "license": "MIT",
   "homepage": "https://github.com/codeappsh/twswift",

@@ -21,8 +21,8 @@ It doesn't build stylesheets. That stays Tailwind's job.
 In a project that uses Tailwind CSS 4:
 
 ```bash
-npx @codeappsh/twswift        # shows what could be better
-npx @codeappsh/twswift --fix  # replaces it in your files
+npx twswift        # shows what could be better
+npx twswift --fix  # replaces it in your files
 ```
 
 <sub>Runs on Macs with Apple silicon and macOS 13 or later.</sub>
