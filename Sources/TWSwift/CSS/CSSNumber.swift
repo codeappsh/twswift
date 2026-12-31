@@ -11,15 +11,23 @@ struct CSSNumber: Equatable {
     }
 
     init?(_ text: some StringProtocol) {
-        let end = text.firstIndex { !($0.isNumber || $0 == "." || $0 == "-" || $0 == "+") } ?? text.endIndex
+        // Most text isn't a number, which the first character tells.
+        guard let first = text.utf8.first, Self.isNumberPart(first) else { return nil }
+        let end = text.utf8.firstIndex { !Self.isNumberPart($0) } ?? text.endIndex
         guard let value = Double(text[..<end]), text[end...].allSatisfy({ $0.isLetter || $0 == "%" }) else { return nil }
         self.init(value, String(text[end...]))
     }
 
-    var text: String { (value == 0 ? 0 : value).formatted(Self.format) + unit }
+    private static func isNumberPart(_ byte: UInt8) -> Bool { UInt8(ascii: "0")...UInt8(ascii: "9") ~= byte || ".-+".utf8.contains(byte) }
 
-    private static let format = FloatingPointFormatStyle<Double>(locale: Locale(identifier: "en_US_POSIX"))
-        .precision(.fractionLength(0...4)).grouping(.never)
+    /// With four digits after the point at most.
+    var text: String { Self.digits(value, scale: 1e4) + unit }
+
+    /// All digits that matter, without `.0`.
+    static func digits(_ value: Double, scale: Double) -> String {
+        let rounded = (value * scale).rounded(.toNearestOrEven) / scale
+        return rounded == rounded.rounded() && abs(rounded) < 1e15 ? String(Int(rounded)) : String(rounded)
+    }
 
     /// What `calc()` gives. Nil when it needs something only the browser knows.
     static func calculate(_ expression: String) -> CSSNumber? {

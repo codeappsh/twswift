@@ -64,8 +64,7 @@ extension CSSNumber {
     /// All digits, without a unit for zero.
     var exact: String {
         guard value != 0 else { return ["%", "deg", "s", "fr"].contains(unit) ? "0" + unit : "0" }
-        let rounded = (value * 1e8).rounded() / 1e8
-        return (rounded == rounded.rounded() && abs(rounded) < 1e15 ? String(Int(rounded)) : String(rounded)) + unit
+        return CSSNumber.digits(value, scale: 1e8) + unit
     }
 
     /// Lengths in pixels, angles in degrees and times in seconds.

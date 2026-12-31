@@ -28,7 +28,10 @@ public struct CSSColor: Hashable, Sendable {
     /// `#fb2c36`, with the opacity after it when it isn't solid.
     public var text: String {
         guard alpha > 0 else { return "transparent" }
-        let hex = [red, green, blue].map { String(format: "%02x", Int((min(max($0, 0), 1) * 255).rounded())) }.joined()
+        let hex = [red, green, blue].map { part in
+            let digits = String(Int((min(max(part, 0), 1) * 255).rounded()), radix: 16)
+            return digits.utf8.count == 1 ? "0" + digits : digits
+        }.joined()
         return "#" + hex + (alpha < 1 ? " / \(CSSNumber(alpha * 100, "%").text)" : "")
     }
 

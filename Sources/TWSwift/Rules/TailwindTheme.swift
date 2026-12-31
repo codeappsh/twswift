@@ -45,7 +45,8 @@ struct TailwindTheme {
 
     /// Fills in variables and does the arithmetic, so `calc(var(--spacing) * 4)` becomes `1rem`.
     func resolve(_ value: String) -> String {
-        CSSFunction.replacingCalculations(in: fillIn(value, depth: 0)) { CSSNumber.calculate($0)?.text }
+        guard value.utf8.contains(UInt8(ascii: "(")) else { return value }
+        return CSSFunction.replacingCalculations(in: fillIn(value, depth: 0)) { CSSNumber.calculate($0)?.text }
     }
 
     /// Fills in what `@theme` says. Other variables can change on the page.
