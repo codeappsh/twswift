@@ -1,7 +1,7 @@
 {
   "name": "twswift",
   "version": "0.1.0",
-  "description": "Finds and fixes Tailwind CSS classes that have a better name",
+  "description": "Tailwind linter and autocomplete, written in Swift.",
   "keywords": ["tailwind", "tailwindcss", "lint", "codemod", "swift", "macos"],
   "author": "codeapp.sh",
   "license": "MIT",

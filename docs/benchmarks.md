@@ -1,22 +1,29 @@
 # Benchmarks
 
-| Job | Tailwind | twswift | |
+| Job | Tailwind | TWswift | |
 | --- | ---: | ---: | ---: |
-| List all 23,286 classes, from reading the theme on | 40 | **14** | 2.9× |
-| Show the CSS of all of them | 237 | **91** | 2.6× |
-| Find better names for 11,003 classes | 1,157 | **293** | 4.0× |
+| Fix the 5,403 classes in [shadcn/ui](https://github.com/shadcn-ui/ui) | 2,166 | **418** | 5.2× |
+| Fix the 4,542 classes in [Cal.com](https://github.com/calcom/cal.com) | 4,545 | **308** | 14.8× |
+| Suggest classes | 40 | **15** | 2.7× |
 
 <sub>Milliseconds, the middle one of 11 rounds. Every round is a new process, so both start cold.</sub><br>
 <sub>Apple M5. Tailwind 4.3.5 in Node 25.8.1.</sub>
 
-The jobs aren't exactly the same amount of work:
+What is measured:
 
-- Tailwind writes the full CSS of a class. twswift shows it in short, with variables and colors filled in.
-- twswift gives the same better name as Tailwind for 97.3% of these classes. Most of the others keep their name or get one that does the same.
-- Tailwind remembers its answers, so asking again for the same class is faster there.
+- **Fix classes:** reads the project's CSS and works out what every class should be, on one core. It doesn't include finding the classes in the files or changing those files.
+- **Suggest classes:** reads the theme and lists every class, which an editor does once when it opens a project.
 
-To measure it yourself, which also draws the graph of the README:
+Tailwind has no command like `npx twswift --fix`. Its editor extension suggests the same fixes one by one, with a function called `canonicalizeCandidates`, and that function is what is measured here. Tailwind's upgrade command is for moving to a new version, and leaves `w-[16px]` as it is.
+
+In the chart of the README, every job has its own scale.
+
+Both give the same answer for 99.6% of the classes in shadcn/ui and 97.4% in Cal.com. TWswift leaves most of the others as they are. In Cal.com they are mostly shorter names from a plugin written in JavaScript, which TWswift can't read.
+
+Cal.com has four CSS files. Tailwind loads its theme and plugins again for each one, which is why it takes longer there.
+
+To measure it yourself, which also draws the chart of the README:
 
 ```bash
-node scripts/speed.mjs <project>/node_modules/tailwindcss
+node scripts/speed.mjs <folder with tailwindcss and @tailwindcss/node installed> "shadcn/ui=<its folder>" "Cal.com=<its folder>"
 ```

@@ -1,54 +1,59 @@
-# twswift
+# TWswift
 
-[Tailwind CSS](https://tailwindcss.com) 4 for Mac apps and code editors, in native Swift.
+<p>
+<a href="https://www.npmjs.com/package/twswift"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/npm-dark.svg"><img alt="npm package" src="docs/badges/npm-light.svg"></picture></a>
+<a href="#get-started"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/macos-dark.svg"><img alt="macOS 13 or later" src="docs/badges/macos-light.svg"></picture></a>
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/license-dark.svg"><img alt="License: MIT" src="docs/badges/license-light.svg"></picture></a>
+</p>
+
+Tailwind linter and autocomplete, written in Swift.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/speed-dark.svg">
-  <img alt="Milliseconds, lower is better. List every class: Tailwind 40, twswift 14. Show the CSS of every class: Tailwind 237, twswift 91. Find better names for 11,000 classes: Tailwind 1,157, twswift 293." src="docs/speed-light.svg">
+  <img alt="Milliseconds, lower is better. Fix classes in shadcn/ui: Tailwind 2,166, TWswift 418. Fix classes in Cal.com: Tailwind 4,545, TWswift 308. Suggest classes: Tailwind 40, TWswift 15." src="docs/speed-light.svg">
 </picture>
 
 ## What it does
 
-- **Suggests classes** while you type, with their CSS and their color.
-- **Fixes classes** that have a better name, such as `w-4` for `w-[16px]`.
-- **Knows your project:** its own colors, sizes, classes and variants.
-- **Works on its own**, without Node.
+- **Cleaner code:** turns `w-[16px]` into `w-4`, and old names such as `flex-grow` into `grow`.
+- **Conflicting classes:** warns when two classes clash, such as `p-2 p-4`.
+- **Suggestions as you type:** shows matching classes with their CSS and color.
+- **Your own theme:** includes the colors, sizes and classes from your CSS files.
+- **Small and native:** 0.5 MB of pure Swift, with no dependencies.
 
-It doesn't build stylesheets. That stays Tailwind's job.
-
-## Fix your project
-
-In a project that uses Tailwind CSS 4:
+## Get started
 
 ```bash
-npx twswift        # shows what could be better
-npx twswift --fix  # replaces it in your files
+npm install twswift
+npx twswift
 ```
 
-<sub>Runs on Macs with Apple silicon and macOS 13 or later.</sub>
+Shows which classes can be fixed, and which ones conflict.
 
-## Use it in your app
+### Fix classes in your files
 
-Add the Swift package:
-
-```swift
-.package(url: "https://github.com/codeappsh/twswift.git", branch: "main")
+```bash
+npx twswift --fix
 ```
 
-Then point it at the CSS file that imports Tailwind:
+<sub>Runs on Macs with Apple silicon and macOS 13 or later. Works with Tailwind CSS 4.</sub>
+
+## Fully native for Mac apps
+
+Add TWswift to your Mac app or code editor as a Swift package for suggestions, fixes and conflict warnings. It runs without Node or a
+language server.
 
 ```swift
 import TWSwift
 
-let tailwind = Tailwind(TailwindStylesheet(URL(filePath: "/path/to/app.css")))
-tailwind.suggestions(for: "p-4").first?.css  // padding: 1rem (16px)
-
-let betterNames = BetterNames(tailwind)
-betterNames.name(for: "md:mt-[4px]")  // md:mt-1
+let tailwind = Tailwind(TailwindStylesheet(cssFile))
+let suggestions = tailwind.suggestions(for: "p-4")
 ```
+
+[See editor guide](docs/editor.md)
 
 ## More
 
-[Guide for editors](docs/editor.md) · [Updating to a new Tailwind](docs/updating.md) · [Benchmarks](docs/benchmarks.md) · [Publishing](docs/publishing.md)
+[Benchmarks](docs/benchmarks.md) · [Editor guide](docs/editor.md) · [Working on TWswift](docs/development.md)
 
-[MIT](LICENSE). Used in [Code](https://github.com/codeappsh/code), a code editor for the Mac. Not affiliated with Tailwind Labs, see [NOTICE](NOTICE.md).
+MIT. Not affiliated with Tailwind Labs. See [LICENSE](LICENSE) and [NOTICE](NOTICE.md).

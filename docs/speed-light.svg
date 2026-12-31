@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 296" width="840" height="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 302" width="840" height="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title>Milliseconds for three jobs with Tailwind and twswift</title>
-<text x="0" y="28" fill="#1f2328" font-size="16" font-weight="600">List every class</text>
-<text x="0" y="54" fill="#8B90A0" font-size="14">tailwind</text><path d="M72 40h18.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-18.8z" fill="#8B90A0"/><text x="104.8" y="54" fill="#8B90A0" font-size="14">40</text>
-<text x="0" y="76" fill="#01884F" font-size="14" font-weight="600">twswift</text><path d="M72 62h3.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-3.9z" fill="#01884F"/><text x="89.9" y="76" fill="#01884F" font-size="14" font-weight="600">14</text>
-<text x="0" y="120" fill="#1f2328" font-size="16" font-weight="600">Show the CSS of every class</text>
-<text x="0" y="146" fill="#8B90A0" font-size="14">tailwind</text><path d="M72 132h130.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-130.9z" fill="#8B90A0"/><text x="216.9" y="146" fill="#8B90A0" font-size="14">237</text>
-<text x="0" y="168" fill="#01884F" font-size="14" font-weight="600">twswift</text><path d="M72 154h47.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-47.9z" fill="#01884F"/><text x="133.9" y="168" fill="#01884F" font-size="14" font-weight="600">91</text>
-<text x="0" y="212" fill="#1f2328" font-size="16" font-weight="600">Find better names for 11,000 classes</text>
-<text x="0" y="238" fill="#8B90A0" font-size="14">tailwind</text><path d="M72 224h656.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-656.0z" fill="#8B90A0"/><text x="742.0" y="238" fill="#8B90A0" font-size="14">1,157</text>
-<text x="0" y="260" fill="#01884F" font-size="14" font-weight="600">twswift</text><path d="M72 246h163.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-163.0z" fill="#01884F"/><text x="249.0" y="260" fill="#01884F" font-size="14" font-weight="600">293</text>
-<text x="0" y="288" fill="#59636e" font-size="13">Milliseconds, lower is better</text>
+<text x="0" y="28" fill="#1f2328" font-size="16" font-weight="600">Fix classes in shadcn/ui</text>
+<text x="0" y="54" fill="#8B90A0" font-size="14">tailwind</text><path d="M72 40h656.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-656.0z" fill="#8B90A0"/><text x="742.0" y="54" fill="#8B90A0" font-size="14">2,166</text>
+<text x="0" y="76" fill="#01884F" font-size="14" font-weight="600">twswift</text><path d="M72 62h123.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-123.5z" fill="#01884F"/><text x="209.5" y="76" fill="#01884F" font-size="14" font-weight="600">418</text>
+<text x="0" y="120" fill="#1f2328" font-size="16" font-weight="600">Fix classes in Cal.com</text>
+<text x="0" y="146" fill="#8B90A0" font-size="14">tailwind</text><path d="M72 132h656.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-656.0z" fill="#8B90A0"/><text x="742.0" y="146" fill="#8B90A0" font-size="14">4,545</text>
+<text x="0" y="168" fill="#01884F" font-size="14" font-weight="600">twswift</text><path d="M72 154h40.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-40.7z" fill="#01884F"/><text x="126.7" y="168" fill="#01884F" font-size="14" font-weight="600">308</text>
+<text x="0" y="212" fill="#1f2328" font-size="16" font-weight="600">Suggest classes</text>
+<text x="0" y="238" fill="#8B90A0" font-size="14">tailwind</text><path d="M72 224h656.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-656.0z" fill="#8B90A0"/><text x="742.0" y="238" fill="#8B90A0" font-size="14">40</text>
+<text x="0" y="260" fill="#01884F" font-size="14" font-weight="600">twswift</text><path d="M72 246h242.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-242.9z" fill="#01884F"/><text x="328.9" y="260" fill="#01884F" font-size="14" font-weight="600">15</text>
+<text x="0" y="294" fill="#59636e" font-size="13">Milliseconds, lower is better</text>
 </svg>

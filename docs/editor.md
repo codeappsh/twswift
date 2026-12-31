@@ -1,4 +1,10 @@
-# Guide for editors
+# Editor guide
+
+Add the Swift package:
+
+```swift
+.package(url: "https://github.com/codeappsh/twswift.git", branch: "main")
+```
 
 ## Keep what you made
 
@@ -33,6 +39,15 @@ let fixed = ClassName.replace(classes, in: text, with: better)
 ```
 
 In a project with several stylesheets, `TailwindStylesheet.nearest(to:among:)` says which one a file belongs to.
+
+## Conflicting classes
+
+`ClassConflicts` finds classes that set the same CSS, such as `p-2` next to `p-4`. It gives those that conflict together, so you can underline each of them. Keep it too, because it remembers the classes it has seen.
+
+```swift
+var conflicts = ClassConflicts(tailwind)
+let found = conflicts.find(among: classes, in: text)
+```
 
 ## What it doesn't know
 

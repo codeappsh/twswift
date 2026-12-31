@@ -1,4 +1,8 @@
-# Updating to a new Tailwind
+# Working on TWswift
+
+Run the tests with `swift test`.
+
+## Updating to a new Tailwind
 
 The tests compare this package with what Tailwind says itself. It follows Tailwind 4.3.5 now.
 
@@ -8,7 +12,7 @@ The tests compare this package with what Tailwind says itself. It follows Tailwi
    node scripts/fixtures.mjs <project>/node_modules/tailwindcss
    ```
 
-2. Run `swift test`. It lists every class, CSS, variant and better name that differs.
+2. Run `swift test`. It lists every class, CSS, variant and fix that differs.
 3. Fix them. A new class is usually one line in `Rules/TailwindClasses.txt`.
 4. Some differences are fine, such as CSS that is shown in short. When only those are left, keep them and look through what changed in `differences.txt`:
 
@@ -21,7 +25,7 @@ The tests compare this package with what Tailwind says itself. It follows Tailwi
 
 Colors and sizes need no update. They come from the version that a project has installed.
 
-## Where to look
+### Where to look
 
 | Here | In [Tailwind](https://github.com/tailwindlabs/tailwindcss/tree/v4.3.5/packages/tailwindcss/src) |
 | --- | --- |
@@ -34,3 +38,16 @@ Colors and sizes need no update. They come from the version that a project has i
 | `Search/` | `intellisense.ts`, but with a search of our own |
 
 The files aren't copies. Tailwind builds stylesheets, and this package only has to know what the classes mean.
+
+## Publishing on npm
+
+There are two packages: `@codeappsh/twswift-darwin-arm64` has the program, and `twswift` starts it. Publish the program first, because the other one needs it:
+
+```bash
+cd npm/twswift-darwin-arm64 && bun publish
+cd ../twswift && bun publish
+```
+
+Both build the program first, so what is uploaded is always up to date. Add `--dry-run` to see what would be uploaded.
+
+The version is set in `npm/twswift/package.json`. The build copies it to the other places. It is also in the badge of the README, so run `scripts/badges.py 0.1.0` with the new version.

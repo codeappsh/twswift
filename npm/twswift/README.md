@@ -1,18 +1,29 @@
-# twswift
+# TWswift
 
-Finds [Tailwind CSS](https://tailwindcss.com) 4 classes that have a better name, such as `w-4` for `w-[16px]`, and fixes them. Built for Mac.
+Tailwind linter and autocomplete, written in Swift.
 
 ## Get started
 
-In a project that uses Tailwind CSS 4:
-
 ```bash
-npx twswift        # shows what could be better
-npx twswift --fix  # replaces it in your files
+npm install twswift
+npx twswift
 ```
 
-It knows your project's own colors and sizes, and leaves out what git ignores. Name files or folders to only look there.
+Shows which classes can be fixed, and which ones conflict.
 
-<sub>Runs on Macs with Apple silicon and macOS 13 or later.</sub>
+### Fix classes in your files
 
-MIT. Not affiliated with Tailwind Labs, see NOTICE.md.
+```bash
+npx twswift --fix
+```
+
+<sub>Runs on Macs with Apple silicon and macOS 13 or later. Works with Tailwind CSS 4.</sub>
+
+## What it does
+
+- **Cleaner code:** turns `w-[16px]` into `w-4`, and old names such as `flex-grow` into `grow`.
+- **Conflicting classes:** warns when two classes clash, such as `p-2 p-4`.
+- **Your own theme:** includes the colors, sizes and classes from your CSS files.
+- **Small and native:** 0.5 MB of pure Swift, with no dependencies.
+
+MIT. Not affiliated with Tailwind Labs. See LICENSE and NOTICE.
