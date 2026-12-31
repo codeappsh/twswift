@@ -21,7 +21,7 @@ It doesn't build stylesheets. That stays Tailwind's job.
 Add the package to your app:
 
 ```swift
-.package(url: "https://github.com/codeappsh/twswift.git", from: "0.2.0")
+.package(url: "https://github.com/codeappsh/twswift.git", branch: "main")
 ```
 
 Then point it at the CSS file that imports Tailwind:
