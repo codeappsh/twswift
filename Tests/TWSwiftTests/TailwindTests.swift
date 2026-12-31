@@ -14,6 +14,10 @@ struct TailwindTests {
         #expect(Fixtures.tailwind.suggestions(for: "bg-red-500/33").first?.name == "bg-red-500/33")
     }
 
+    @Test func suggestsTheOppositeOfScreens() {
+        #expect(Fixtures.tailwind.suggestions(for: "not-s").contains { $0.name == "not-sm:" && $0.css == "@media not (width >= 40rem)" })
+    }
+
     @Test func readsTheProject() {
         #expect(Fixtures.tailwind.suggestions(for: "bg-brand").first?.color?.text == "#ff6600")
         #expect(Fixtures.tailwind.suggestions(for: "card").first?.css == "padding: 1rem; container-type: size")

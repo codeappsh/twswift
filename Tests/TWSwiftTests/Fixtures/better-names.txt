@@ -84,3 +84,6 @@ not-[:first-child]:flex
 in-[.dark]:flex
 scale-[75%]
 [background-image:none]
+[@media_not_print]:flex
+[@media_not_(width>=40rem)]:flex
+[@media_not_(orientation:_portrait)]:flex

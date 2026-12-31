@@ -18,7 +18,10 @@ struct TailwindVariant: Hashable {
         let plain = custom + builtIn.filter { !customNames.contains($0.name) }
         let screens = sizes("breakpoint", in: theme, of: "media")
         let containers = sizes("container", in: theme, of: "container", prefix: "@")
-        return screens + plain + containers + plain.filter(\.isState).flatMap(\.combined)
+        let combined = plain.filter(\.isState).flatMap(\.combined)
+        // `max-md` and `min-md` are each other's opposite already.
+        let opposites = (screens.filter { !$0.name.hasPrefix("max-") && !$0.name.hasPrefix("min-") } + plain).compactMap(\.oppositeMedia)
+        return screens + plain + containers + combined + opposites
     }
 
     // MARK: Sizes
@@ -31,6 +34,12 @@ struct TailwindVariant: Hashable {
                 TailwindVariant(name: prefix + start + name, css: "@\(query) (width \(comparison) \(width))")
             }
         }
+    }
+
+    /// `not-print` for `print`. Nil when this isn't a media query.
+    private var oppositeMedia: TailwindVariant? {
+        guard css.hasPrefix("@media ") else { return nil }
+        return TailwindVariant(name: "not-" + name, css: "@media not " + css.dropFirst("@media ".count))
     }
 
     // MARK: States

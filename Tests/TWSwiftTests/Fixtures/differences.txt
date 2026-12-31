@@ -420,29 +420,8 @@ via-transparent | --tw-gradient-via: transparent; --tw-gradient-via-stops: var(-
 * | :is(& > *)
 ** | :is(& *)
 not-hover | &:not(*:hover) @media not (hover: hover)
-not-motion-safe | @media not (prefers-reduced-motion: no-preference)
-not-motion-reduce | @media not (prefers-reduced-motion: reduce)
-not-contrast-more | @media not (prefers-contrast: more)
-not-contrast-less | @media not (prefers-contrast: less)
-not-sm | @media not (width >= 40rem)
-not-md | @media not (width >= 48rem)
-not-lg | @media not (width >= 64rem)
-not-xl | @media not (width >= 80rem)
-not-2xl | @media not (width >= 96rem)
-not-portrait | @media not (orientation: portrait)
-not-landscape | @media not (orientation: landscape)
 not-ltr | &:not(*:where(:dir(ltr), [dir="ltr"], [dir="ltr"] *))
 not-rtl | &:not(*:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *))
-not-print | @media not print
-not-forced-colors | @media not (forced-colors: active)
-not-inverted-colors | @media not (inverted-colors: inverted)
-not-pointer-none | @media not (pointer: none)
-not-pointer-coarse | @media not (pointer: coarse)
-not-pointer-fine | @media not (pointer: fine)
-not-any-pointer-none | @media not (any-pointer: none)
-not-any-pointer-coarse | @media not (any-pointer: coarse)
-not-any-pointer-fine | @media not (any-pointer: fine)
-not-noscript | @media not (scripting: none)
 group-first | :is(:where(.group):first-child &)
 group-last | :is(:where(.group):last-child &)
 group-only | :is(:where(.group):only-child &)
@@ -753,30 +732,9 @@ transform-[none] transform-none
 [&:not(*:enabled)]:flex [&:not(*:enabled)]:flex
 [&:not(*:disabled)]:flex [&:not(*:disabled)]:flex
 [&:not(*:is([inert],_[inert]_*))]:flex [&:not(*:is([inert],[inert]_*))]:flex
-[@media_not_(prefers-reduced-motion:_no-preference)]:flex not-motion-safe:flex
-[@media_not_(prefers-reduced-motion:_reduce)]:flex not-motion-reduce:flex
-[@media_not_(prefers-contrast:_more)]:flex not-contrast-more:flex
-[@media_not_(prefers-contrast:_less)]:flex not-contrast-less:flex
-[@media_not_(width_>=_40rem)]:flex not-sm:flex
-[@media_not_(width_>=_48rem)]:flex not-md:flex
-[@media_not_(width_>=_64rem)]:flex not-lg:flex
-[@media_not_(width_>=_80rem)]:flex not-xl:flex
-[@media_not_(width_>=_96rem)]:flex not-2xl:flex
-[@media_not_(orientation:_portrait)]:flex not-portrait:flex
-[@media_not_(orientation:_landscape)]:flex not-landscape:flex
 [&:not(*:where(:dir(ltr),_[dir="ltr"],_[dir="ltr"]_*))]:flex [&:not(*:where(:dir(ltr),[dir="ltr"],[dir="ltr"]_*))]:flex
 [&:not(*:where(:dir(rtl),_[dir="rtl"],_[dir="rtl"]_*))]:flex [&:not(*:where(:dir(rtl),[dir="rtl"],[dir="rtl"]_*))]:flex
 [&:not(*:is(.dark_*))]:flex [&:not(*:is(.dark_*))]:flex
-[@media_not_print]:flex not-print:flex
-[@media_not_(forced-colors:_active)]:flex not-forced-colors:flex
-[@media_not_(inverted-colors:_inverted)]:flex not-inverted-colors:flex
-[@media_not_(pointer:_none)]:flex not-pointer-none:flex
-[@media_not_(pointer:_coarse)]:flex not-pointer-coarse:flex
-[@media_not_(pointer:_fine)]:flex not-pointer-fine:flex
-[@media_not_(any-pointer:_none)]:flex not-any-pointer-none:flex
-[@media_not_(any-pointer:_coarse)]:flex not-any-pointer-coarse:flex
-[@media_not_(any-pointer:_fine)]:flex not-any-pointer-fine:flex
-[@media_not_(scripting:_none)]:flex not-noscript:flex
 [:is(:where(.group):is([inert],_[inert]_*)_&)]:flex [:is(:where(.group):is([inert],[inert]_*)_&)]:flex
 [:is(:where(.group):where(:dir(ltr),_[dir="ltr"],_[dir="ltr"]_*)_&)]:flex [:is(:where(.group):where(:dir(ltr),[dir="ltr"],[dir="ltr"]_*)_&)]:flex
 [:is(:where(.group):where(:dir(rtl),_[dir="rtl"],_[dir="rtl"]_*)_&)]:flex [:is(:where(.group):where(:dir(rtl),[dir="rtl"],[dir="rtl"]_*)_&)]:flex

@@ -79,6 +79,9 @@ not-[:first-child]:flex not-first:flex
 in-[.dark]:flex in-[.dark]:flex
 scale-[75%] scale-[75%]
 [background-image:none] bg-none
+[@media_not_print]:flex not-print:flex
+[@media_not_(width>=40rem)]:flex not-sm:flex
+[@media_not_(orientation:_portrait)]:flex not-portrait:flex
 -bottom-[16px] -bottom-4
 -bottom-[37px] -bottom-9.25
 -bottom-[1.5rem] -bottom-6
@@ -10738,12 +10741,10 @@ zoom-[0.5] zoom-[0.5]
 [@media_not_(width_>=_64rem)]:flex not-lg:flex
 [@media_not_(width_>=_80rem)]:flex not-xl:flex
 [@media_not_(width_>=_96rem)]:flex not-2xl:flex
-[@media_not_(orientation:_portrait)]:flex not-portrait:flex
 [@media_not_(orientation:_landscape)]:flex not-landscape:flex
 [&:not(*:where(:dir(ltr),_[dir="ltr"],_[dir="ltr"]_*))]:flex [&:not(*:where(:dir(ltr),[dir="ltr"],[dir="ltr"]_*))]:flex
 [&:not(*:where(:dir(rtl),_[dir="rtl"],_[dir="rtl"]_*))]:flex [&:not(*:where(:dir(rtl),[dir="rtl"],[dir="rtl"]_*))]:flex
 [&:not(*:is(.dark_*))]:flex [&:not(*:is(.dark_*))]:flex
-[@media_not_print]:flex not-print:flex
 [@media_not_(forced-colors:_active)]:flex not-forced-colors:flex
 [@media_not_(inverted-colors:_inverted)]:flex not-inverted-colors:flex
 [@media_not_(pointer:_none)]:flex not-pointer-none:flex
