@@ -41,6 +41,8 @@ extension Tailwind {
 
     /// `[2rem]` for `[calc(1rem*2)]`, and `[--spacing(3)]` for `[calc(var(--spacing)*3)]`
     func simplified(_ value: String) -> String {
+        // Looking for a pattern takes a while.
+        guard value.contains("calc(") else { return value }
         if let match = value.wholeMatch(of: /calc\(var\(--spacing\) ?\* ?([^\s()]+)\)/) { return "--spacing(\(match.1))" }
         return CSSText.calculated(value)
     }
