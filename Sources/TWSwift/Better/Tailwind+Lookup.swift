@@ -63,7 +63,9 @@ private extension TailwindRule {
     /// Some names have a rule for lengths and one for words.
     func fits(_ value: String) -> Bool {
         let number = CSSNumber(value)
-        if css.contains("-width: {}") || css.contains("thickness") { return number != nil || value.hasPrefix("calc(") }
+        if css.contains("-width: {}") || css.contains("thickness") { 
+            return number != nil || value.contains(/^(calc|min|max|clamp)\(|^(thin|medium|thick)$/)
+        }
         if css.hasPrefix("font-weight") { return number?.unit.isEmpty == true || value.hasPrefix("var(") }
         if css.hasPrefix("font-family") { return number == nil }
         return true

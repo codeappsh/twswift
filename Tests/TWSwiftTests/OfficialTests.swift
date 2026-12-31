@@ -36,7 +36,7 @@ struct OfficialTests {
 
     // MARK: Comparing
 
-    enum Subject: String, CaseIterable { case css, variants, canonical }
+    enum Subject: String, CaseIterable { case css, variants, canonical, conflicts }
 
     /// The lines of Tailwind that say something else than this package.
     private static func differences(in subject: Subject) throws -> [String] {
@@ -44,6 +44,7 @@ struct OfficialTests {
         case .css: hasSameCSS
         case .variants: hasSameSelector
         case .canonical: hasSameBetterName
+        case .conflicts: hasSameConflict
         }
         return try lines(of: subject.rawValue + ".txt").filter { !isSame($0) }
     }
@@ -65,6 +66,19 @@ struct OfficialTests {
         let names = line.split(separator: " ").map(String.init)
         return Fixtures.betterNames.name(for: names[0]) ?? names[0] == names[1]
     }
+
+    /// Both have to say the same about the class and the one it conflicts with. Classes that don't conflict come first themselves.
+    private static func hasSameConflict(_ line: String) -> Bool {
+        let names = line.split(separator: " ").map(String.init)
+        guard let properties = Fixtures.tailwind.properties(of: names[0]) else { return false }
+        return firstClasses[properties] == firstClasses[Fixtures.tailwind.properties(of: names[1]) ?? ""] && firstClasses[properties] == names[1]
+    }
+
+    /// By what they set, the first class of the list.
+    private static let firstClasses: [String: String] = {
+        let first = (try? lines(of: "conflicts.txt"))?.compactMap { $0.split(separator: " ").last.map(String.init) } ?? []
+        return Dictionary(first.compactMap { name in Fixtures.tailwind.properties(of: name).map { ($0, name) } }) { first, _ in first }
+    }()
 
     // MARK: Helpers
 

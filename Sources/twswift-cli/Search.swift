@@ -1,7 +1,7 @@
 import Foundation
 import TWSwift
 
-/// Looks for better names in files, on all cores.
+/// Looks for classes to fix and classes that conflict, on all cores.
 struct Search {
     private let files: SourceFiles
 
@@ -13,29 +13,35 @@ struct Search {
         let classes: [ClassName]
     }
 
-    func run() async throws -> [FixableFile] {
+    func run(warns: Bool = true) async throws -> [CheckedFile] {
         guard !files.stylesheets.isEmpty else {
             throw Failure(message: "no CSS file here has @import \"tailwindcss\" in it. This needs a project with Tailwind CSS 4.")
         }
         let read = await Self.inParallel(files.files) { Self.read($0) }
-        var found: [FixableFile] = []
+        var checked: [CheckedFile] = []
         var skipped: [URL] = []
         var searched = 0
         for (stylesheet, files) in Dictionary(grouping: read, by: { TailwindStylesheet.nearest(to: $0.url, among: self.files.stylesheets) }) {
             guard let stylesheet else { continue }
-            guard let names = await Self.betterNames(for: Set(files.flatMap { $0.classes.map(\.name) }), stylesheet) else {
+            guard let tailwind = Self.tailwind(for: stylesheet) else {
                 skipped.append(stylesheet)
                 continue
             }
             searched += files.count
-            found += files.compactMap { FixableFile(url: $0.url, text: $0.text, classes: $0.classes, betterNames: names) }
+            async let betterNames = Self.betterNames(for: Set(files.flatMap { $0.classes.map(\.name) }), tailwind)
+            var conflicts = ClassConflicts(tailwind)
+            let found = files.map { conflicts.find(among: $0.classes, in: $0.text) }
+            let names = await betterNames
+            checked += zip(files, found).compactMap { file, conflicts in
+                CheckedFile(url: file.url, text: file.text, classes: file.classes, betterNames: names, conflicts: conflicts)
+            }
         }
         let missing = skipped.count == 1 ? skipped[0].relativePath(to: ".") : "\(skipped.count) CSS files"
         if !skipped.isEmpty, searched == 0 {
             throw Failure(message: "Tailwind isn't installed for \(missing). Install the project's packages first.")
         }
-        if !skipped.isEmpty { Command.warn("skipped the files that use \(missing), because Tailwind isn't installed there") }
-        return found.sorted { $0.url.path < $1.url.path }
+        if warns, !skipped.isEmpty { Command.warn("skipped the files that use \(missing), because Tailwind isn't installed there") }
+        return checked.sorted { $0.url.path < $1.url.path }
     }
 
     /// Nil for files that aren't text or have no classes.
@@ -49,10 +55,13 @@ struct Search {
     }
 
     /// Nil when Tailwind isn't installed, because its sizes and colors are unknown then.
-    private static func betterNames(for names: Set<String>, _ url: URL) async -> [String: String]? {
+    private static func tailwind(for url: URL) -> Tailwind? {
         let stylesheet = TailwindStylesheet(url)
-        guard !stylesheet.missingImports.contains(where: { $0.hasPrefix("tailwindcss") }) else { return nil }
-        let betterNames = BetterNames(Tailwind(stylesheet))
+        return stylesheet.missingImports.contains { $0.hasPrefix("tailwindcss") } ? nil : Tailwind(stylesheet)
+    }
+
+    private static func betterNames(for names: Set<String>, _ tailwind: Tailwind) async -> [String: String] {
+        let betterNames = BetterNames(tailwind)
         let found = await inParallel(Array(names)) { name in betterNames.name(for: name).map { (name, $0) } }
         return Dictionary(uniqueKeysWithValues: found)
     }

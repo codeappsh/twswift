@@ -16,6 +16,18 @@ import Testing
         #expect(try await Search(SourceFiles.find([folder.path])).run().isEmpty)
     }
 
+    @Test func findsConflictsAndLeavesThem() async throws {
+        let folder = try Self.makeProject()
+        defer { try? FileManager.default.removeItem(at: folder) }
+        let page = folder.appendingPathComponent("page.tsx")
+        let text = "<p className=\"p-2 w-4 p-4\" />"
+        try Data(text.utf8).write(to: page)
+        let found = try await Search(SourceFiles.find([folder.path])).run()
+        #expect(found.map { $0.conflicts.map { $0.map(\.name) } } == [[["p-2", "p-4"]]])
+        try found.forEach { try $0.fix() }
+        #expect(try String(contentsOf: page, encoding: .utf8) == text)
+    }
+
     @Test func saysWhenTailwindIsNotInstalled() async throws {
         let folder = try Self.makeProject()
         defer { try? FileManager.default.removeItem(at: folder) }
