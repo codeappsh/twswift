@@ -20,6 +20,7 @@ extension TailwindRule {
             case .word(let name, let css): [Choice(name: name, css: css)]
             case .spacing: Self.spacings + theme.choices(in: "spacing")
             case .fraction: Self.fractions
+            case .ratio: [Choice]()
             case .theme(let group): theme.choices(in: group)
             }
         }
@@ -27,16 +28,22 @@ extension TailwindRule {
 
     /// Values the list leaves out because there are endless ones, such as `p-13` and `w-5/7`.
     func choice(typed text: Substring) -> Choice? {
-        let parts = text.split(separator: "/", omittingEmptySubsequences: false).map { Int($0) }
-        let quarters = Double(text).map { $0 * 4 }
+        let parts = text.split(separator: "/", omittingEmptySubsequences: false).map(Self.number)
         for value in values {
             switch value {
-            case .spacing: if let quarters, quarters >= 0, quarters == quarters.rounded() { return Self.spacing(quarters / 4) }
-            case .fraction: if parts.count == 2, let top = parts[0], let bottom = parts[1], bottom > 0 { return Self.fraction(top, bottom) }
+            case .spacing: if let steps = Self.number(text) { return Self.spacing(steps) }
+            case .fraction: if parts.count == 2, let top = parts[0].flatMap(Int.init(exactly:)), let bottom = parts[1].flatMap(Int.init(exactly:)), bottom > 0 { return Self.fraction(top, bottom) }
+            case .ratio: if parts.count == 2, !parts.contains(nil) { return Choice(name: String(text), css: String(text)) }
             default: break
             }
         }
-        return takesNumbers && text.allSatisfy(\.isNumber) && !text.isEmpty ? Choice(name: String(text), css: String(text)) : nil
+        return takesNumbers && Self.number(text).flatMap(Int.init(exactly:)) != nil ? Choice(name: String(text), css: String(text)) : nil
+    }
+
+    /// A multiple of a quarter. Tailwind doesn't know other ways to write it, such as `4.0` and `04`.
+    private static func number(_ text: Substring) -> Double? {
+        guard let number = CSSNumber(text), number.unit.isEmpty, number.value >= 0, number.value.remainder(dividingBy: 0.25) == 0, number.text == text else { return nil }
+        return number.value
     }
 
     private static func spacing(_ steps: Double) -> Choice {

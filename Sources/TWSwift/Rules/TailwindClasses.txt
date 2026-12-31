@@ -899,7 +899,7 @@ wrap-normal | overflow-wrap: normal
 @container-* | normal | container-type: {}
 accent-* | {colors} | accent-color: {}
 animate-* | {animate}; none | animation: {}
-aspect-* | auto; square=1 / 1; {aspect} | aspect-ratio: {}
+aspect-* | auto; square=1 / 1; {aspect}; {ratio} | aspect-ratio: {}
 auto-cols-* | auto; fr=minmax(0, 1fr); max=max-content; min=min-content | grid-auto-columns: {}
 auto-rows-* | auto; fr=minmax(0, 1fr); max=max-content; min=min-content | grid-auto-rows: {}
 backdrop-blur-* | {blur} | backdrop-filter: blur({})

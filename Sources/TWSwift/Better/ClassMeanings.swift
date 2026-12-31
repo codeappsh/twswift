@@ -81,6 +81,6 @@ extension TailwindRule {
 
     /// Nil when the list only has a short form of the CSS.
     fileprivate var pattern: CSSPattern? {
-        css.contains("…") || css.isEmpty ? nil : CSSPattern(values.isEmpty ? css : CSSText.tight(css))
+        css.contains("…") || css.isEmpty ? nil : CSSPattern(css)
     }
 }

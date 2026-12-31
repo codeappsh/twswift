@@ -33,6 +33,8 @@ struct TailwindRule {
         /// The spacing scale: any multiple of a quarter.
         case spacing
         case fraction
+        /// Any two numbers, such as `3/4`.
+        case ratio
         /// From the theme, such as `color` or `radius`.
         case theme(String)
     }
@@ -62,6 +64,7 @@ struct TailwindRule {
         switch text {
         case "{spacing}": [.spacing]
         case "{fraction}": [.fraction]
+        case "{ratio}": [.ratio]
         case "{colors}": [.theme("color"), word("current=currentcolor"), word("inherit"), word("transparent")]
         case "{percent}": percentages.map { .word(name: "\($0)%", css: "\($0)%") }
         case "{opacity}": percentages.map { .word(name: "\($0)", css: "\($0)") }

@@ -10,6 +10,8 @@ struct CSSPattern {
     private static let units = ["px", "%", "ms", "deg"]
 
     init(_ css: String) {
+        // `translate, x` and `translate,x` are the same.
+        let css = CSSText.tight(css)
         guard css.contains("{}") else {
             (parts, number) = ([css.contains(";") ? css : Self.meaning(ofDeclaration: css)], nil)
             return

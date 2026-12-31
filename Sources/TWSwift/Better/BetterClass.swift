@@ -131,14 +131,14 @@ struct BetterClass {
         "transform": "transform-", "filter": "filter-", "background-size": "bg-size-", "background-position": "bg-position-", "background-image": "bg-",
     ]
 
-    /// Classes set these together with others, so a property alone is something else. Also all widths of borders.
+    /// Classes set these together with others, so a property alone is something else.
     private static let sharedProperties: Set = [
-        "-moz-osx-font-smoothing", "-webkit-line-clamp", "backdrop-filter", "border-spacing", "box-shadow", "font-variant-numeric", "scale",
-        "scroll-snap-strictness", "touch-action", "transition-property", "translate", "user-select",
+        "-moz-osx-font-smoothing", "-webkit-line-clamp", "backdrop-filter", "border-spacing", "box-shadow", "font-variant-numeric", "outline-width",
+        "scale", "scroll-snap-strictness", "touch-action", "transition-property", "translate", "user-select",
     ]
 
     private func canStandAlone(_ property: String) -> Bool {
-        !Self.sharedProperties.contains(property) && !property.contains(" ") && (!property.hasSuffix("-width") || property == "stroke-width")
+        !Self.sharedProperties.contains(property) && !property.contains(" ") && !(property.hasPrefix("border-") && property.hasSuffix("-width"))
     }
 
     private func name(property: String, value: String) -> String {

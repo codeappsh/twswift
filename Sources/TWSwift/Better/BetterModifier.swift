@@ -14,7 +14,7 @@ struct BetterModifier {
     private func percentage(_ modifier: String) -> Double? {
         let isWritten = modifier.hasPrefix("[")
         guard let number = CSSNumber(isWritten ? String(modifier.dropFirst().dropLast()) : modifier),
-              number.unit.isEmpty || number.unit == "%" else { return nil }
+              isWritten ? number.unit.isEmpty || number.unit == "%" : number.text == modifier && number.unit.isEmpty else { return nil }
         let value = isWritten && number.unit.isEmpty ? number.value * 100 : number.value
         return (value * 4).rounded() == value * 4 && (0...100).contains(value) ? value : nil
     }
