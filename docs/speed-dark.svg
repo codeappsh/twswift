@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 296" width="840" height="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Milliseconds for three jobs with Tailwind and twswift</title>
+<text x="0" y="28" fill="#f0f6fc" font-size="16" font-weight="600">List every class</text>
+<text x="0" y="54" fill="#747A8B" font-size="14">tailwind</text><path d="M72 40h18.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-18.8z" fill="#747A8B"/><text x="104.8" y="54" fill="#747A8B" font-size="14">40</text>
+<text x="0" y="76" fill="#00DE75" font-size="14" font-weight="600">twswift</text><path d="M72 62h3.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-3.9z" fill="#00DE75"/><text x="89.9" y="76" fill="#00DE75" font-size="14" font-weight="600">14</text>
+<text x="0" y="120" fill="#f0f6fc" font-size="16" font-weight="600">Show the CSS of every class</text>
+<text x="0" y="146" fill="#747A8B" font-size="14">tailwind</text><path d="M72 132h130.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-130.9z" fill="#747A8B"/><text x="216.9" y="146" fill="#747A8B" font-size="14">237</text>
+<text x="0" y="168" fill="#00DE75" font-size="14" font-weight="600">twswift</text><path d="M72 154h47.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-47.9z" fill="#00DE75"/><text x="133.9" y="168" fill="#00DE75" font-size="14" font-weight="600">91</text>
+<text x="0" y="212" fill="#f0f6fc" font-size="16" font-weight="600">Find better names for 11,000 classes</text>
+<text x="0" y="238" fill="#747A8B" font-size="14">tailwind</text><path d="M72 224h656.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-656.0z" fill="#747A8B"/><text x="742.0" y="238" fill="#747A8B" font-size="14">1,157</text>
+<text x="0" y="260" fill="#00DE75" font-size="14" font-weight="600">twswift</text><path d="M72 246h163.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-163.0z" fill="#00DE75"/><text x="249.0" y="260" fill="#00DE75" font-size="14" font-weight="600">293</text>
+<text x="0" y="288" fill="#9198a1" font-size="13">Milliseconds, lower is better</text>
+</svg>

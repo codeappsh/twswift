@@ -1,6 +1,6 @@
 // Compares the speed with Tailwind itself, and draws the graph of the README:
 //   node scripts/speed.mjs <project>/node_modules/tailwindcss
-// Every round is a new process, so both start cold. Close other work first.
+// Every round is a new process, so both start cold. Close other work first, and copy the times to `docs/benchmarks.md` and the README.
 import { execFileSync } from 'node:child_process'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -45,7 +45,7 @@ function compare(tailwind) {
     .map(([title, job]) => ({ title, tailwind: median(times.tailwind[job]), twswift: median(times.twswift[job]) }))
   console.table(jobs)
   writeFileSync(new URL('docs/speed-light.svg', root), graph(jobs, { text: '#1f2328', note: '#59636e', tailwind: '#8B90A0', twswift: '#01884F' }))
-  writeFileSync(new URL('docs/speed-dark.svg', root), graph(jobs, DARK))
+  writeFileSync(new URL('docs/speed-dark.svg', root), graph(jobs, { text: '#f0f6fc', note: '#9198a1', tailwind: '#747A8B', twswift: '#00DE75' }))
 }
 
 function add(times, output) {
