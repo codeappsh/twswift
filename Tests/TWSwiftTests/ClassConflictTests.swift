@@ -2,6 +2,16 @@ import Testing
 @testable import TWSwift
 
 struct ClassConflictTests {
+    @Test func forgetsNamesWhenThereAreTooMany() {
+        var known = KnownAnswers<String?>()
+        let limit = KnownAnswers<String?>.limit
+        for number in 0..<limit { known.remember(nil, for: "p-\(number)") }
+        #expect(known.count == limit)
+        known.remember("padding", for: "p-4.5")
+        #expect(known.count == 1)
+        #expect(known["p-4.5"] == "padding")
+    }
+
     @Test(arguments: [
         ("p-2 flex p-4", "p-2+p-4"),
         ("p-2 w-4 p-[3px] h-4 w-8", "p-2+p-[3px] w-4+w-8"),

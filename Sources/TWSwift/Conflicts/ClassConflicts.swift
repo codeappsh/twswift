@@ -4,9 +4,8 @@
 public struct ClassConflicts: Sendable {
     private let tailwind: Tailwind
     private let variants: BetterVariant
-    /// Projects use the same classes and variants in many places.
-    private var effects: [String: String?] = [:]
-    private var variantNames: [String: [String]] = [:]
+    private var effects = KnownAnswers<String?>()
+    private var variantNames = KnownAnswers<[String]>()
 
     public init(_ tailwind: Tailwind) {
         self.tailwind = tailwind
@@ -40,7 +39,7 @@ public struct ClassConflicts: Sendable {
     private mutating func knownEffect(of name: String) -> String? {
         if let known = effects[name] { return known }
         let effect = effect(of: name)
-        effects[name] = .some(effect)
+        effects.remember(effect, for: name)
         return effect
     }
 
@@ -55,7 +54,7 @@ public struct ClassConflicts: Sendable {
     private mutating func knownNames(for variant: String) -> [String] {
         if let known = variantNames[variant] { return known }
         let names = variants.names(for: variant)
-        variantNames[variant] = names
+        variantNames.remember(names, for: variant)
         return names
     }
 }
