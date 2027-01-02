@@ -1,0 +1,3 @@
+# Our own tools, which GitHub shouldn't count as part of the project's languages
+scripts/** -linguist-detectable
+npm/build.mjs -linguist-detectable

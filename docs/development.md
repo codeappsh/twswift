@@ -50,4 +50,4 @@ cd ../twswift && bun publish
 
 Both build the program first, so what is uploaded is always up to date. Add `--dry-run` to see what would be uploaded.
 
-The version is set in `npm/twswift/package.json`. The build copies it to the other places. It is also in the badge of the README, so run `scripts/badges.py 0.1.0` with the new version.
+The version is set in `npm/twswift/package.json`. The build copies it to the other places. The README has it in a picture too, so also change it in `docs/badges/npm-light.svg` and `npm-dark.svg`.
